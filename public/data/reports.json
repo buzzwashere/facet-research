@@ -1,0 +1,6870 @@
+[
+  {
+    "id": "NR-1247",
+    "type": "Sports",
+    "title": "Marathon record falls in Washington",
+    "abstract": "Desmond Achterby broke the course record at the Washington marathon in cool, still weather. Organizers said it was the largest field in the race's history.",
+    "keywords": [
+      "training",
+      "sponsors",
+      "marathon",
+      "race"
+    ],
+    "priority": "low",
+    "people": [
+      "Desmond Achterby",
+      "Lucian Thornquist",
+      "Amara Nwosuke"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-27T11:54:16.616Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "sport": "Athletics"
+    }
+  },
+  {
+    "id": "NR-1246",
+    "type": "Science",
+    "title": "Boston lab grows coral that resists heat",
+    "abstract": "Researchers in Boston have bred coral that survives warmer water. Ines Cordovane said field trials would begin within a year.",
+    "keywords": [
+      "climate",
+      "ocean",
+      "conservation",
+      "laboratory"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane",
+      "Beatriz Solvanne"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T11:47:06.381Z",
+    "location": {
+      "name": "Boston",
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    "details": {
+      "field": "Marine biology"
+    }
+  },
+  {
+    "id": "NR-1245",
+    "type": "Politics",
+    "title": "Trade talks resume in New York",
+    "abstract": "Negotiators returned to New York to restart talks on tariffs. Noor Hashemira said a deal on farm goods was within reach.",
+    "keywords": [
+      "diplomacy",
+      "exports",
+      "farmers",
+      "treaty",
+      "trade"
+    ],
+    "priority": "low",
+    "people": [
+      "Noor Hashemira",
+      "Callum Strathbrook",
+      "Priya Valmonde"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T11:22:59.391Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "policyArea": "Trade",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1244",
+    "type": "Sports",
+    "title": "Star player signs with Seoul club",
+    "abstract": "Omar Belhadine has signed a three-year contract with a club in Seoul. The transfer ends a summer of speculation about the forward's future.",
+    "keywords": [
+      "supporters",
+      "club",
+      "coach",
+      "agent",
+      "transfer"
+    ],
+    "priority": "medium",
+    "people": [
+      "Omar Belhadine",
+      "Desmond Achterby"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-27T10:24:02.492Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1243",
+    "type": "Politics",
+    "title": "Transit funding inquiry opens in Seoul",
+    "abstract": "A public inquiry will examine how money for rail upgrades was spent. Mara Ellingsworth is expected to give evidence in Seoul next week.",
+    "keywords": [
+      "railway",
+      "transit",
+      "auditors",
+      "contracts",
+      "budget"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Winston Aldergate"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-27T09:54:14.030Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "policyArea": "Transport",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1242",
+    "type": "Sports",
+    "title": "Boston bids to host summer games",
+    "abstract": "Officials in Boston presented plans for new venues and an athletes' village. Yuki Harunobe, who chairs the bid, said existing stadiums would cut the cost.",
+    "keywords": [
+      "budget",
+      "olympics",
+      "bid",
+      "athletes",
+      "sponsors"
+    ],
+    "priority": "medium",
+    "people": [
+      "Yuki Harunobe",
+      "Rafael Montequina"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T08:37:10.075Z",
+    "location": {
+      "name": "Boston",
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    "details": {
+      "sport": "Olympics"
+    }
+  },
+  {
+    "id": "NR-1241",
+    "type": "Health",
+    "title": "Clean air zone cuts asthma visits in New York",
+    "abstract": "Hospital visits for asthma have dropped since New York limited older cars. Mara Ellingsworth said children had benefited the most.",
+    "keywords": [
+      "children",
+      "traffic",
+      "emissions",
+      "hospital"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Greta Lindqvarn"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-27T08:13:24.566Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "healthTopic": "Air quality"
+    }
+  },
+  {
+    "id": "NR-1240",
+    "type": "Sports",
+    "title": "Tennis open begins in Washington under new rules",
+    "abstract": "Matches at the Washington open will use a shorter tie-break this year. Tobias Renkfeld said the change would help players recover between rounds.",
+    "keywords": [
+      "umpires",
+      "rules",
+      "crowd",
+      "injuries",
+      "tennis"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T06:06:53.065Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "sport": "Tennis"
+    }
+  },
+  {
+    "id": "NR-1239",
+    "type": "Weather",
+    "title": "Wildfire spreads through remote forest",
+    "abstract": "A wildfire has burned through forest far from the nearest town. Hana Kirishawa, who is leading the crews, said wind was the main concern.",
+    "keywords": [
+      "firefighters",
+      "smoke",
+      "wind",
+      "wildfire",
+      "drought"
+    ],
+    "priority": "high",
+    "people": [
+      "Hana Kirishawa",
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T05:57:39.486Z",
+    "location": {
+      "name": null,
+      "lat": -23.71,
+      "lon": -48.19
+    },
+    "details": {
+      "hazard": "Wildfire",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1238",
+    "type": "Health",
+    "title": "New York hospital opens early diagnosis center",
+    "abstract": "A hospital in New York has opened a center to speed up cancer diagnosis. Tobias Renkfeld said most patients would have results within a week.",
+    "keywords": [
+      "screening",
+      "nurses",
+      "funding",
+      "patients",
+      "cancer"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T04:05:47.061Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "healthTopic": "Cancer care"
+    }
+  },
+  {
+    "id": "NR-1237",
+    "type": "Business",
+    "title": "Chip maker plans factory near Los Angeles",
+    "abstract": "A chip maker will build a factory outside Los Angeles, creating about two thousand jobs. Chief executive Mara Ellingsworth said construction would start in spring.",
+    "keywords": [
+      "factory",
+      "suppliers",
+      "semiconductors",
+      "jobs"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Ines Cordovane",
+      "Anton Dvorsakov"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T02:46:39.082Z",
+    "location": {
+      "name": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    "details": {
+      "industry": "Technology"
+    }
+  },
+  {
+    "id": "NR-1236",
+    "type": "Weather",
+    "title": "Wildfire spreads through remote forest",
+    "abstract": "A wildfire has burned through forest far from the nearest town. Kwame Osterfield, who is leading the crews, said wind was the main concern.",
+    "keywords": [
+      "wildfire",
+      "rescue",
+      "smoke",
+      "drought",
+      "climate"
+    ],
+    "priority": "high",
+    "people": [
+      "Kwame Osterfield"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-27T01:44:06.343Z",
+    "location": {
+      "name": null,
+      "lat": 49.02,
+      "lon": 6.58
+    },
+    "details": {
+      "hazard": "Wildfire",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1235",
+    "type": "Arts",
+    "title": "Lost painting goes on show in Seoul",
+    "abstract": "A painting missing for eighty years has gone on display in Seoul. Curator Mara Ellingsworth traced it through a set of old auction records.",
+    "keywords": [
+      "museum",
+      "exhibition",
+      "restoration",
+      "painting"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-27T00:13:21.285Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "artForm": "Visual art"
+    }
+  },
+  {
+    "id": "NR-1234",
+    "type": "Business",
+    "title": "Tourism rebounds in Seoul",
+    "abstract": "Hotels in Seoul report their busiest season in five years. Sinead Corrowan of the visitors' bureau said long-haul travelers had returned.",
+    "keywords": [
+      "visitors",
+      "hotels",
+      "airlines",
+      "investment",
+      "tourism"
+    ],
+    "priority": "high",
+    "people": [
+      "Sinead Corrowan",
+      "Beatriz Solvanne"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-26T21:32:32.990Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "industry": "Tourism"
+    }
+  },
+  {
+    "id": "NR-1233",
+    "type": "Arts",
+    "title": "Orchestra in Manchester names new conductor",
+    "abstract": "Ines Cordovane will lead the Manchester orchestra from next season. The conductor plans free concerts in schools across the city.",
+    "keywords": [
+      "orchestra",
+      "schools",
+      "festival",
+      "concert",
+      "conductor"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane",
+      "Sinead Corrowan"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-26T19:17:54.993Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "artForm": "Music"
+    }
+  },
+  {
+    "id": "NR-1232",
+    "type": "Arts",
+    "title": "Manchester film festival opens with a debut",
+    "abstract": "The Manchester film festival opened with a first feature by Mara Ellingsworth. The drama follows three sisters who inherit a failing cinema.",
+    "keywords": [
+      "film",
+      "festival",
+      "audience",
+      "director"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Leonie Vasserman",
+      "Sinead Corrowan"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-26T18:42:21.394Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "artForm": "Film"
+    }
+  },
+  {
+    "id": "NR-1231",
+    "type": "Politics",
+    "title": "Washington council approves housing budget",
+    "abstract": "Councillors in Washington passed a budget that puts new money into affordable housing. Lucian Thornquist, who led the negotiations, called the vote a turning point after months of delay.",
+    "keywords": [
+      "developers",
+      "council",
+      "vote",
+      "housing",
+      "tenants"
+    ],
+    "priority": "high",
+    "people": [
+      "Lucian Thornquist",
+      "Leonie Vasserman",
+      "Anton Dvorsakov"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-26T17:57:15.616Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "policyArea": "Housing",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1230",
+    "type": "Politics",
+    "title": "Cape Town council approves housing budget",
+    "abstract": "Councillors in Cape Town passed a budget that puts new money into affordable housing. Desmond Achterby, who led the negotiations, called the vote a turning point after months of delay.",
+    "keywords": [
+      "vote",
+      "developers",
+      "tenants",
+      "council",
+      "budget"
+    ],
+    "priority": "low",
+    "people": [
+      "Desmond Achterby"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-26T17:49:23.339Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "policyArea": "Housing",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1229",
+    "type": "Arts",
+    "title": "Lost painting goes on show in Edinburgh",
+    "abstract": "A painting missing for eighty years has gone on display in Edinburgh. Curator Amara Nwosuke traced it through a set of old auction records.",
+    "keywords": [
+      "exhibition",
+      "heritage",
+      "painting",
+      "curator"
+    ],
+    "priority": "medium",
+    "people": [
+      "Amara Nwosuke",
+      "Greta Lindqvarn"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-26T11:31:46.398Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "artForm": "Visual art"
+    }
+  },
+  {
+    "id": "NR-1228",
+    "type": "Politics",
+    "title": "Trade talks resume in Brussels",
+    "abstract": "Negotiators returned to Brussels to restart talks on tariffs. Hana Kirishawa said a deal on farm goods was within reach.",
+    "keywords": [
+      "treaty",
+      "farmers",
+      "negotiators",
+      "tariffs"
+    ],
+    "priority": "high",
+    "people": [
+      "Hana Kirishawa"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-26T10:49:54.922Z",
+    "location": {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35
+    },
+    "details": {
+      "policyArea": "Trade",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1227",
+    "type": "Weather",
+    "title": "Heat wave strains power supply in Madrid",
+    "abstract": "Demand for cooling pushed the Madrid power grid close to its limit. Beatriz Solvanne said the city would open public cooling centers.",
+    "keywords": [
+      "water",
+      "hospital",
+      "climate",
+      "heatwave"
+    ],
+    "priority": "high",
+    "people": [
+      "Beatriz Solvanne"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-26T07:14:33.855Z",
+    "location": {
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    "details": {
+      "hazard": "Heat wave",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1226",
+    "type": "Weather",
+    "title": "Storm strengthens over open water",
+    "abstract": "Forecasters are tracking a storm that gained strength overnight. Hana Kirishawa said ships in the area had been told to change course.",
+    "keywords": [
+      "forecast",
+      "ships",
+      "satellite",
+      "rain"
+    ],
+    "priority": "medium",
+    "people": [
+      "Hana Kirishawa"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-26T05:53:26.679Z",
+    "location": {
+      "name": null,
+      "lat": 55.38,
+      "lon": -4.2
+    },
+    "details": {
+      "hazard": "Storm",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1225",
+    "type": "Politics",
+    "title": "Trade talks resume in Los Angeles",
+    "abstract": "Negotiators returned to Los Angeles to restart talks on tariffs. Noor Hashemira said a deal on farm goods was within reach.",
+    "keywords": [
+      "farmers",
+      "trade",
+      "treaty",
+      "exports"
+    ],
+    "priority": "medium",
+    "people": [
+      "Noor Hashemira"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-26T03:54:36.033Z",
+    "location": {
+      "name": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    "details": {
+      "policyArea": "Trade",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1224",
+    "type": "Politics",
+    "title": "Climate bill divides lawmakers in New York",
+    "abstract": "A bill to cut emissions from buildings has split the governing coalition. Tobias Renkfeld urged colleagues in New York to accept a slower timetable.",
+    "keywords": [
+      "coalition",
+      "energy",
+      "emissions",
+      "legislation"
+    ],
+    "priority": "high",
+    "people": [
+      "Tobias Renkfeld",
+      "Priya Valmonde"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-26T03:02:41.209Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "policyArea": "Climate",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1223",
+    "type": "Business",
+    "title": "Rail strike disrupts São Paulo commuters",
+    "abstract": "Train services around São Paulo were cut to a third as staff walked out over pay. Union leader Greta Lindqvarn said further strikes were planned.",
+    "keywords": [
+      "union",
+      "negotiators",
+      "jobs",
+      "strike",
+      "wages"
+    ],
+    "priority": "low",
+    "people": [
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-26T00:26:04.809Z",
+    "location": {
+      "name": "São Paulo",
+      "lat": -23.55,
+      "lon": -46.63
+    },
+    "details": {
+      "industry": "Transport"
+    }
+  },
+  {
+    "id": "NR-1222",
+    "type": "Sports",
+    "title": "Star player signs with Manchester club",
+    "abstract": "Mara Ellingsworth has signed a three-year contract with a club in Manchester. The transfer ends a summer of speculation about the forward's future.",
+    "keywords": [
+      "club",
+      "contract",
+      "football",
+      "salary",
+      "agent"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Kwame Osterfield"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-25T21:02:28.281Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1221",
+    "type": "Science",
+    "title": "Moderate earthquake recorded",
+    "abstract": "Sensors picked up a moderate earthquake away from populated areas. Seismologist Yuki Harunobe said no damage had been reported.",
+    "keywords": [
+      "tremors",
+      "rescue",
+      "research",
+      "sensors",
+      "data"
+    ],
+    "priority": "high",
+    "people": [
+      "Yuki Harunobe",
+      "Kwame Osterfield"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-25T18:17:38.357Z",
+    "location": {
+      "name": null,
+      "lat": -32.89,
+      "lon": 17.96
+    },
+    "details": {
+      "field": "Geology"
+    }
+  },
+  {
+    "id": "NR-1220",
+    "type": "Weather",
+    "title": "Storm brings flooding to Tokyo",
+    "abstract": "Heavy rain flooded streets and closed schools in Tokyo. Emergency chief Noor Hashemira asked residents to avoid travel overnight.",
+    "keywords": [
+      "traffic",
+      "flood",
+      "drainage",
+      "schools"
+    ],
+    "priority": "medium",
+    "people": [
+      "Noor Hashemira"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-25T16:06:06.917Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "hazard": "Flood",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1219",
+    "type": "Weather",
+    "title": "Wildfire spreads through remote forest",
+    "abstract": "A wildfire has burned through forest far from the nearest town. Mara Ellingsworth, who is leading the crews, said wind was the main concern.",
+    "keywords": [
+      "forest",
+      "smoke",
+      "climate",
+      "wind",
+      "wildfire"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-25T06:51:43.909Z",
+    "location": {
+      "name": null,
+      "lat": 51.76,
+      "lon": 2.25
+    },
+    "details": {
+      "hazard": "Wildfire",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1218",
+    "type": "Health",
+    "title": "Clean air zone cuts asthma visits in São Paulo",
+    "abstract": "Hospital visits for asthma have dropped since São Paulo limited older cars. Greta Lindqvarn said children had benefited the most.",
+    "keywords": [
+      "asthma",
+      "hospital",
+      "research",
+      "emissions"
+    ],
+    "priority": "medium",
+    "people": [
+      "Greta Lindqvarn",
+      "Tobias Renkfeld"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-25T04:18:29.151Z",
+    "location": {
+      "name": "São Paulo",
+      "lat": -23.55,
+      "lon": -46.63
+    },
+    "details": {
+      "healthTopic": "Air quality"
+    }
+  },
+  {
+    "id": "NR-1217",
+    "type": "Sports",
+    "title": "New York bids to host summer games",
+    "abstract": "Officials in New York presented plans for new venues and an athletes' village. Omar Belhadine, who chairs the bid, said existing stadiums would cut the cost.",
+    "keywords": [
+      "bid",
+      "tourism",
+      "budget",
+      "venues"
+    ],
+    "priority": "medium",
+    "people": [
+      "Omar Belhadine"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-24T22:41:07.933Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "sport": "Olympics"
+    }
+  },
+  {
+    "id": "NR-1216",
+    "type": "Science",
+    "title": "Telescope team in Los Angeles spots distant planet",
+    "abstract": "Astronomers in Los Angeles have found a rocky planet orbiting a dim star. Desmond Achterby, who led the study, said its size was close to Earth's.",
+    "keywords": [
+      "orbit",
+      "telescope",
+      "astronomy",
+      "data"
+    ],
+    "priority": "low",
+    "people": [
+      "Desmond Achterby"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-24T18:45:07.976Z",
+    "location": {
+      "name": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    "details": {
+      "field": "Astronomy"
+    }
+  },
+  {
+    "id": "NR-1215",
+    "type": "Science",
+    "title": "Robot surgeon passes early trial in Tokyo",
+    "abstract": "A robot completed simple operations without help in a trial in Tokyo. Desmond Achterby cautioned that wider use was still years away.",
+    "keywords": [
+      "robot",
+      "hospital",
+      "research",
+      "patients"
+    ],
+    "priority": "high",
+    "people": [
+      "Desmond Achterby"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-24T16:42:47.293Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "field": "Robotics"
+    }
+  },
+  {
+    "id": "NR-1214",
+    "type": "Sports",
+    "title": "Late goal sends Los Angeles into the final",
+    "abstract": "A goal in stoppage time gave Los Angeles a place in the final. Captain Yuki Harunobe praised a defense that held firm for most of the second half.",
+    "keywords": [
+      "defense",
+      "stadium",
+      "final",
+      "supporters",
+      "coach"
+    ],
+    "priority": "low",
+    "people": [
+      "Yuki Harunobe",
+      "Beatriz Solvanne",
+      "Kwame Osterfield"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-24T14:29:28.189Z",
+    "location": {
+      "name": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1213",
+    "type": "Health",
+    "title": "Nurses in Seoul vote on new contract",
+    "abstract": "Nurses in Seoul will vote on a contract that limits night shifts. Greta Lindqvarn, who speaks for the union, said safe staffing was the main issue.",
+    "keywords": [
+      "patients",
+      "union",
+      "wages",
+      "staffing"
+    ],
+    "priority": "low",
+    "people": [
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-24T11:20:23.551Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "healthTopic": "Workforce"
+    }
+  },
+  {
+    "id": "NR-1212",
+    "type": "Science",
+    "title": "London lab grows coral that resists heat",
+    "abstract": "Researchers in London have bred coral that survives warmer water. Mara Ellingsworth said field trials would begin within a year.",
+    "keywords": [
+      "ocean",
+      "research",
+      "laboratory",
+      "conservation",
+      "coral"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Callum Strathbrook"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-24T09:11:12.153Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "field": "Marine biology"
+    }
+  },
+  {
+    "id": "NR-1211",
+    "type": "Arts",
+    "title": "Novel set in London wins book prize",
+    "abstract": "Mara Ellingsworth has won a major prize for a novel set in the back streets of London. Judges praised its humor and its sense of place.",
+    "keywords": [
+      "novel",
+      "judges",
+      "publisher",
+      "translation",
+      "literature"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Kwame Osterfield",
+      "Hana Kirishawa"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-24T08:01:22.996Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "artForm": "Literature"
+    }
+  },
+  {
+    "id": "NR-1210",
+    "type": "Science",
+    "title": "Research ship maps unknown seabed ridge",
+    "abstract": "A survey ship has mapped a ridge that was missing from existing charts. Mara Ellingsworth said the data would improve tsunami models.",
+    "keywords": [
+      "ocean",
+      "satellite",
+      "seabed",
+      "research",
+      "species"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Hana Kirishawa"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-24T05:46:26.640Z",
+    "location": {
+      "name": null,
+      "lat": 39.98,
+      "lon": -75.42
+    },
+    "details": {
+      "field": "Oceanography"
+    }
+  },
+  {
+    "id": "NR-1209",
+    "type": "Health",
+    "title": "Clean air zone cuts asthma visits in Boston",
+    "abstract": "Hospital visits for asthma have dropped since Boston limited older cars. Priya Valmonde said children had benefited the most.",
+    "keywords": [
+      "cars",
+      "pollution",
+      "hospital",
+      "asthma"
+    ],
+    "priority": "high",
+    "people": [
+      "Priya Valmonde",
+      "Noor Hashemira",
+      "Mara Ellingsworth"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-23T15:45:15.806Z",
+    "location": {
+      "name": "Boston",
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    "details": {
+      "healthTopic": "Air quality"
+    }
+  },
+  {
+    "id": "NR-1208",
+    "type": "Arts",
+    "title": "Lost painting goes on show in London",
+    "abstract": "A painting missing for eighty years has gone on display in London. Curator Mara Ellingsworth traced it through a set of old auction records.",
+    "keywords": [
+      "restoration",
+      "heritage",
+      "painting",
+      "auction"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Yuki Harunobe"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-23T15:24:19.254Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "artForm": "Visual art"
+    }
+  },
+  {
+    "id": "NR-1207",
+    "type": "Sports",
+    "title": "Star player signs with Madrid club",
+    "abstract": "Winston Aldergate has signed a three-year contract with a club in Madrid. The transfer ends a summer of speculation about the forward's future.",
+    "keywords": [
+      "contract",
+      "football",
+      "salary",
+      "transfer",
+      "coach"
+    ],
+    "priority": "medium",
+    "people": [
+      "Winston Aldergate"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-22T18:18:48.793Z",
+    "location": {
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1206",
+    "type": "Health",
+    "title": "Flu cases climb in Tokyo",
+    "abstract": "Doctors in Tokyo are treating twice as many flu cases as last winter. Health officer Noor Hashemira urged older residents to get a vaccine.",
+    "keywords": [
+      "flu",
+      "schools",
+      "winter",
+      "patients",
+      "hospital"
+    ],
+    "priority": "high",
+    "people": [
+      "Noor Hashemira",
+      "Kwame Osterfield"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-22T17:51:00.035Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "healthTopic": "Infectious disease"
+    }
+  },
+  {
+    "id": "NR-1205",
+    "type": "Politics",
+    "title": "Voters in Madrid head to the polls",
+    "abstract": "Polling stations opened early in Madrid for a closely watched election. Campaigners for Tobias Renkfeld said turnout would decide the result.",
+    "keywords": [
+      "vote",
+      "campaign",
+      "ballots",
+      "candidates"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld",
+      "Priya Valmonde",
+      "Amara Nwosuke"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-22T13:06:14.589Z",
+    "location": {
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    "details": {
+      "policyArea": "Elections",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1204",
+    "type": "Science",
+    "title": "Robot surgeon passes early trial in London",
+    "abstract": "A robot completed simple operations without help in a trial in London. Ines Cordovane cautioned that wider use was still years away.",
+    "keywords": [
+      "safety",
+      "robot",
+      "software",
+      "research",
+      "hospital"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-22T11:18:02.539Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "field": "Robotics"
+    }
+  },
+  {
+    "id": "NR-1203",
+    "type": "Business",
+    "title": "Startup from London raises money for battery recycling",
+    "abstract": "A young company in London has raised funds to recycle batteries from electric cars. Founder Callum Strathbrook expects the first plant to open next year.",
+    "keywords": [
+      "climate",
+      "recycling",
+      "factory",
+      "energy",
+      "startup"
+    ],
+    "priority": "high",
+    "people": [
+      "Callum Strathbrook"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-22T11:15:45.782Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "industry": "Energy"
+    }
+  },
+  {
+    "id": "NR-1202",
+    "type": "Weather",
+    "title": "Storm strengthens over open water",
+    "abstract": "Forecasters are tracking a storm that gained strength overnight. Hana Kirishawa said ships in the area had been told to change course.",
+    "keywords": [
+      "ocean",
+      "satellite",
+      "forecast",
+      "storm",
+      "rain"
+    ],
+    "priority": "low",
+    "people": [
+      "Hana Kirishawa",
+      "Yuki Harunobe",
+      "Lucian Thornquist"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-22T10:38:01.451Z",
+    "location": {
+      "name": null,
+      "lat": 35.33,
+      "lon": 128.45
+    },
+    "details": {
+      "hazard": "Storm",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1201",
+    "type": "Weather",
+    "title": "Storm brings flooding to Cape Town",
+    "abstract": "Heavy rain flooded streets and closed schools in Cape Town. Emergency chief Mara Ellingsworth asked residents to avoid travel overnight.",
+    "keywords": [
+      "schools",
+      "rescue",
+      "storm",
+      "traffic",
+      "insurance"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Tobias Renkfeld"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-22T04:27:27.627Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "hazard": "Flood",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1200",
+    "type": "Politics",
+    "title": "Climate bill divides lawmakers in London",
+    "abstract": "A bill to cut emissions from buildings has split the governing coalition. Tobias Renkfeld urged colleagues in London to accept a slower timetable.",
+    "keywords": [
+      "energy",
+      "emissions",
+      "climate",
+      "targets",
+      "vote"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld",
+      "Anton Dvorsakov",
+      "Sinead Corrowan"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-21T23:32:21.840Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "policyArea": "Climate",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1199",
+    "type": "Business",
+    "title": "Chip maker plans factory near Berlin",
+    "abstract": "A chip maker will build a factory outside Berlin, creating about two thousand jobs. Chief executive Amara Nwosuke said construction would start in spring.",
+    "keywords": [
+      "energy",
+      "suppliers",
+      "semiconductors",
+      "jobs"
+    ],
+    "priority": "high",
+    "people": [
+      "Amara Nwosuke",
+      "Desmond Achterby",
+      "Hana Kirishawa"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-21T16:19:26.568Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "industry": "Technology"
+    }
+  },
+  {
+    "id": "NR-1198",
+    "type": "Sports",
+    "title": "Late goal sends Paris into the final",
+    "abstract": "A goal in stoppage time gave Paris a place in the final. Captain Greta Lindqvarn praised a defense that held firm for most of the second half.",
+    "keywords": [
+      "final",
+      "defense",
+      "coach",
+      "supporters",
+      "stadium"
+    ],
+    "priority": "medium",
+    "people": [
+      "Greta Lindqvarn",
+      "Leonie Vasserman",
+      "Rafael Montequina"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-21T06:46:33.282Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1197",
+    "type": "Sports",
+    "title": "Solo sailor passes halfway point",
+    "abstract": "Tobias Renkfeld has passed the halfway point of a solo voyage. The sailor reported a broken rudder but plans to continue.",
+    "keywords": [
+      "sailing",
+      "record",
+      "sponsors",
+      "ships"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-21T06:42:51.169Z",
+    "location": {
+      "name": null,
+      "lat": 38.67,
+      "lon": -72.52
+    },
+    "details": {
+      "sport": "Sailing"
+    }
+  },
+  {
+    "id": "NR-1196",
+    "type": "Arts",
+    "title": "Theater reopens in Paris after restoration",
+    "abstract": "A century-old theater in Paris has reopened after a long restoration. Sinead Corrowan will direct the first production, a new comedy.",
+    "keywords": [
+      "director",
+      "theater",
+      "restoration",
+      "actors"
+    ],
+    "priority": "high",
+    "people": [
+      "Sinead Corrowan"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-21T01:10:38.346Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "artForm": "Theater"
+    }
+  },
+  {
+    "id": "NR-1195",
+    "type": "Science",
+    "title": "Moderate earthquake recorded",
+    "abstract": "Sensors picked up a moderate earthquake away from populated areas. Seismologist Tobias Renkfeld said no damage had been reported.",
+    "keywords": [
+      "geology",
+      "sensors",
+      "tremors",
+      "safety",
+      "earthquake"
+    ],
+    "priority": "high",
+    "people": [
+      "Tobias Renkfeld",
+      "Beatriz Solvanne"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-20T18:37:02.712Z",
+    "location": {
+      "name": null,
+      "lat": 50.91,
+      "lon": -2.08
+    },
+    "details": {
+      "field": "Geology"
+    }
+  },
+  {
+    "id": "NR-1194",
+    "type": "Science",
+    "title": "Robot surgeon passes early trial in Sydney",
+    "abstract": "A robot completed simple operations without help in a trial in Sydney. Ines Cordovane cautioned that wider use was still years away.",
+    "keywords": [
+      "patients",
+      "safety",
+      "engineers",
+      "hospital"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane",
+      "Noor Hashemira",
+      "Hana Kirishawa"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-20T12:18:53.183Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "field": "Robotics"
+    }
+  },
+  {
+    "id": "NR-1193",
+    "type": "Science",
+    "title": "Robot surgeon passes early trial in Manchester",
+    "abstract": "A robot completed simple operations without help in a trial in Manchester. Priya Valmonde cautioned that wider use was still years away.",
+    "keywords": [
+      "safety",
+      "engineers",
+      "research",
+      "software"
+    ],
+    "priority": "medium",
+    "people": [
+      "Priya Valmonde"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-20T06:11:37.349Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "field": "Robotics"
+    }
+  },
+  {
+    "id": "NR-1192",
+    "type": "Arts",
+    "title": "Novel set in Seoul wins book prize",
+    "abstract": "Mara Ellingsworth has won a major prize for a novel set in the back streets of Seoul. Judges praised its humor and its sense of place.",
+    "keywords": [
+      "literature",
+      "judges",
+      "awards",
+      "translation",
+      "publisher"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-20T05:09:22.017Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "artForm": "Literature"
+    }
+  },
+  {
+    "id": "NR-1191",
+    "type": "Sports",
+    "title": "Marathon record falls in Edinburgh",
+    "abstract": "Rafael Montequina broke the course record at the Edinburgh marathon in cool, still weather. Organizers said it was the largest field in the race's history.",
+    "keywords": [
+      "sponsors",
+      "record",
+      "medal",
+      "weather",
+      "race"
+    ],
+    "priority": "high",
+    "people": [
+      "Rafael Montequina"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-20T00:41:37.159Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "sport": "Athletics"
+    }
+  },
+  {
+    "id": "NR-1190",
+    "type": "Sports",
+    "title": "Late goal sends New York into the final",
+    "abstract": "A goal in stoppage time gave New York a place in the final. Captain Omar Belhadine praised a defense that held firm for most of the second half.",
+    "keywords": [
+      "supporters",
+      "goal",
+      "penalty",
+      "defense",
+      "football"
+    ],
+    "priority": "low",
+    "people": [
+      "Omar Belhadine",
+      "Winston Aldergate",
+      "Beatriz Solvanne"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-19T20:16:59.821Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1189",
+    "type": "Politics",
+    "title": "Climate bill divides lawmakers in São Paulo",
+    "abstract": "A bill to cut emissions from buildings has split the governing coalition. Noor Hashemira urged colleagues in São Paulo to accept a slower timetable.",
+    "keywords": [
+      "energy",
+      "vote",
+      "coalition",
+      "climate"
+    ],
+    "priority": "medium",
+    "people": [
+      "Noor Hashemira",
+      "Anton Dvorsakov",
+      "Ines Cordovane"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-19T19:48:05.470Z",
+    "location": {
+      "name": "São Paulo",
+      "lat": -23.55,
+      "lon": -46.63
+    },
+    "details": {
+      "policyArea": "Climate",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1188",
+    "type": "Arts",
+    "title": "Lost painting goes on show in New York",
+    "abstract": "A painting missing for eighty years has gone on display in New York. Curator Tobias Renkfeld traced it through a set of old auction records.",
+    "keywords": [
+      "collectors",
+      "auction",
+      "heritage",
+      "museum",
+      "painting"
+    ],
+    "priority": "high",
+    "people": [
+      "Tobias Renkfeld",
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-19T16:27:45.208Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "artForm": "Visual art"
+    }
+  },
+  {
+    "id": "NR-1187",
+    "type": "Sports",
+    "title": "Marathon record falls in London",
+    "abstract": "Beatriz Solvanne broke the course record at the London marathon in cool, still weather. Organizers said it was the largest field in the race's history.",
+    "keywords": [
+      "record",
+      "training",
+      "marathon",
+      "race"
+    ],
+    "priority": "medium",
+    "people": [
+      "Beatriz Solvanne",
+      "Lucian Thornquist",
+      "Yuki Harunobe"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-19T12:55:42.387Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "sport": "Athletics"
+    }
+  },
+  {
+    "id": "NR-1186",
+    "type": "Arts",
+    "title": "Orchestra in Cape Town names new conductor",
+    "abstract": "Tobias Renkfeld will lead the Cape Town orchestra from next season. The conductor plans free concerts in schools across the city.",
+    "keywords": [
+      "schools",
+      "concert",
+      "audience",
+      "music"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld",
+      "Hana Kirishawa"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-19T06:11:09.116Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "artForm": "Music"
+    }
+  },
+  {
+    "id": "NR-1185",
+    "type": "Science",
+    "title": "Research ship maps unknown seabed ridge",
+    "abstract": "A survey ship has mapped a ridge that was missing from existing charts. Sinead Corrowan said the data would improve tsunami models.",
+    "keywords": [
+      "species",
+      "research",
+      "seabed",
+      "ships"
+    ],
+    "priority": "high",
+    "people": [
+      "Sinead Corrowan",
+      "Ines Cordovane",
+      "Leonie Vasserman"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-18T15:03:56.207Z",
+    "location": {
+      "name": null,
+      "lat": 54.73,
+      "lon": -1.34
+    },
+    "details": {
+      "field": "Oceanography"
+    }
+  },
+  {
+    "id": "NR-1184",
+    "type": "Arts",
+    "title": "Novel set in Chicago wins book prize",
+    "abstract": "Mara Ellingsworth has won a major prize for a novel set in the back streets of Chicago. Judges praised its humor and its sense of place.",
+    "keywords": [
+      "translation",
+      "literature",
+      "judges",
+      "readers",
+      "prize"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Beatriz Solvanne"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-18T09:57:01.872Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "artForm": "Literature"
+    }
+  },
+  {
+    "id": "NR-1183",
+    "type": "Sports",
+    "title": "Solo sailor passes halfway point",
+    "abstract": "Amara Nwosuke has passed the halfway point of a solo voyage. The sailor reported a broken rudder but plans to continue.",
+    "keywords": [
+      "sponsors",
+      "race",
+      "safety",
+      "ocean"
+    ],
+    "priority": "low",
+    "people": [
+      "Amara Nwosuke",
+      "Winston Aldergate"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-18T05:19:11.108Z",
+    "location": {
+      "name": null,
+      "lat": 47.99,
+      "lon": 2.05
+    },
+    "details": {
+      "sport": "Sailing"
+    }
+  },
+  {
+    "id": "NR-1182",
+    "type": "Science",
+    "title": "Research ship maps unknown seabed ridge",
+    "abstract": "A survey ship has mapped a ridge that was missing from existing charts. Mara Ellingsworth said the data would improve tsunami models.",
+    "keywords": [
+      "species",
+      "data",
+      "research",
+      "seabed"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-17T20:14:52.575Z",
+    "location": {
+      "name": null,
+      "lat": 45.08,
+      "lon": -76.99
+    },
+    "details": {
+      "field": "Oceanography"
+    }
+  },
+  {
+    "id": "NR-1181",
+    "type": "Science",
+    "title": "Tokyo lab grows coral that resists heat",
+    "abstract": "Researchers in Tokyo have bred coral that survives warmer water. Anton Dvorsakov said field trials would begin within a year.",
+    "keywords": [
+      "climate",
+      "coral",
+      "conservation",
+      "species",
+      "ocean"
+    ],
+    "priority": "high",
+    "people": [
+      "Anton Dvorsakov",
+      "Mara Ellingsworth"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-17T17:44:00.025Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "field": "Marine biology"
+    }
+  },
+  {
+    "id": "NR-1180",
+    "type": "Science",
+    "title": "Robot surgeon passes early trial in Washington",
+    "abstract": "A robot completed simple operations without help in a trial in Washington. Yuki Harunobe cautioned that wider use was still years away.",
+    "keywords": [
+      "surgery",
+      "research",
+      "patients",
+      "safety",
+      "engineers"
+    ],
+    "priority": "medium",
+    "people": [
+      "Yuki Harunobe",
+      "Winston Aldergate",
+      "Priya Valmonde"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-17T14:27:42.065Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "field": "Robotics"
+    }
+  },
+  {
+    "id": "NR-1179",
+    "type": "Science",
+    "title": "Cape Town lab grows coral that resists heat",
+    "abstract": "Researchers in Cape Town have bred coral that survives warmer water. Sinead Corrowan said field trials would begin within a year.",
+    "keywords": [
+      "climate",
+      "ocean",
+      "species",
+      "research",
+      "temperature"
+    ],
+    "priority": "low",
+    "people": [
+      "Sinead Corrowan"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-17T07:40:13.127Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "field": "Marine biology"
+    }
+  },
+  {
+    "id": "NR-1178",
+    "type": "Health",
+    "title": "Sydney hospital opens early diagnosis center",
+    "abstract": "A hospital in Sydney has opened a center to speed up cancer diagnosis. Mara Ellingsworth said most patients would have results within a week.",
+    "keywords": [
+      "diagnosis",
+      "research",
+      "nurses",
+      "hospital",
+      "screening"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Omar Belhadine"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-17T06:40:23.450Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "healthTopic": "Cancer care"
+    }
+  },
+  {
+    "id": "NR-1177",
+    "type": "Business",
+    "title": "Startup from Edinburgh raises money for battery recycling",
+    "abstract": "A young company in Edinburgh has raised funds to recycle batteries from electric cars. Founder Anton Dvorsakov expects the first plant to open next year.",
+    "keywords": [
+      "factory",
+      "batteries",
+      "investment",
+      "climate"
+    ],
+    "priority": "medium",
+    "people": [
+      "Anton Dvorsakov"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-17T06:11:12.750Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "industry": "Energy"
+    }
+  },
+  {
+    "id": "NR-1176",
+    "type": "Arts",
+    "title": "Sydney film festival opens with a debut",
+    "abstract": "The Sydney film festival opened with a first feature by Omar Belhadine. The drama follows three sisters who inherit a failing cinema.",
+    "keywords": [
+      "audience",
+      "actors",
+      "festival",
+      "film",
+      "cinema"
+    ],
+    "priority": "high",
+    "people": [
+      "Omar Belhadine",
+      "Beatriz Solvanne"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-16T15:10:55.071Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "artForm": "Film"
+    }
+  },
+  {
+    "id": "NR-1175",
+    "type": "Science",
+    "title": "Telescope team in Berlin spots distant planet",
+    "abstract": "Astronomers in Berlin have found a rocky planet orbiting a dim star. Priya Valmonde, who led the study, said its size was close to Earth's.",
+    "keywords": [
+      "research",
+      "star",
+      "telescope",
+      "planet"
+    ],
+    "priority": "low",
+    "people": [
+      "Priya Valmonde"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-16T14:49:49.098Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "field": "Astronomy"
+    }
+  },
+  {
+    "id": "NR-1174",
+    "type": "Business",
+    "title": "Rail strike disrupts Sydney commuters",
+    "abstract": "Train services around Sydney were cut to a third as staff walked out over pay. Union leader Ines Cordovane said further strikes were planned.",
+    "keywords": [
+      "jobs",
+      "strike",
+      "transit",
+      "railway",
+      "negotiators"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane",
+      "Rafael Montequina",
+      "Hana Kirishawa"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-16T05:46:45.910Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "industry": "Transport"
+    }
+  },
+  {
+    "id": "NR-1173",
+    "type": "Weather",
+    "title": "Storm brings flooding to Nairobi",
+    "abstract": "Heavy rain flooded streets and closed schools in Nairobi. Emergency chief Rafael Montequina asked residents to avoid travel overnight.",
+    "keywords": [
+      "schools",
+      "flood",
+      "insurance",
+      "drainage"
+    ],
+    "priority": "medium",
+    "people": [
+      "Rafael Montequina",
+      "Kwame Osterfield"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-16T03:18:08.637Z",
+    "location": {
+      "name": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82
+    },
+    "details": {
+      "hazard": "Flood",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1172",
+    "type": "Politics",
+    "title": "Transit funding inquiry opens in London",
+    "abstract": "A public inquiry will examine how money for rail upgrades was spent. Ines Cordovane is expected to give evidence in London next week.",
+    "keywords": [
+      "evidence",
+      "taxes",
+      "railway",
+      "budget"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane",
+      "Rafael Montequina",
+      "Callum Strathbrook"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-15T16:01:18.905Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "policyArea": "Transport",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1171",
+    "type": "Business",
+    "title": "Tourism rebounds in Paris",
+    "abstract": "Hotels in Paris report their busiest season in five years. Rafael Montequina of the visitors' bureau said long-haul travelers had returned.",
+    "keywords": [
+      "restaurants",
+      "hotels",
+      "jobs",
+      "inflation",
+      "airlines"
+    ],
+    "priority": "high",
+    "people": [
+      "Rafael Montequina",
+      "Tobias Renkfeld"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-15T09:05:15.352Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "industry": "Tourism"
+    }
+  },
+  {
+    "id": "NR-1170",
+    "type": "Business",
+    "title": "Tourism rebounds in Sydney",
+    "abstract": "Hotels in Sydney report their busiest season in five years. Greta Lindqvarn of the visitors' bureau said long-haul travelers had returned.",
+    "keywords": [
+      "investment",
+      "visitors",
+      "inflation",
+      "airlines",
+      "jobs"
+    ],
+    "priority": "low",
+    "people": [
+      "Greta Lindqvarn",
+      "Ines Cordovane"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-15T03:04:25.860Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "industry": "Tourism"
+    }
+  },
+  {
+    "id": "NR-1169",
+    "type": "Arts",
+    "title": "Orchestra in Madrid names new conductor",
+    "abstract": "Winston Aldergate will lead the Madrid orchestra from next season. The conductor plans free concerts in schools across the city.",
+    "keywords": [
+      "donors",
+      "schools",
+      "festival",
+      "conductor",
+      "music"
+    ],
+    "priority": "low",
+    "people": [
+      "Winston Aldergate",
+      "Amara Nwosuke"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-14T20:13:10.606Z",
+    "location": {
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    "details": {
+      "artForm": "Music"
+    }
+  },
+  {
+    "id": "NR-1168",
+    "type": "Arts",
+    "title": "Madrid film festival opens with a debut",
+    "abstract": "The Madrid film festival opened with a first feature by Leonie Vasserman. The drama follows three sisters who inherit a failing cinema.",
+    "keywords": [
+      "film",
+      "actors",
+      "director",
+      "premiere"
+    ],
+    "priority": "high",
+    "people": [
+      "Leonie Vasserman"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-14T18:37:51.669Z",
+    "location": {
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    "details": {
+      "artForm": "Film"
+    }
+  },
+  {
+    "id": "NR-1167",
+    "type": "Weather",
+    "title": "Snow closes Chicago airport",
+    "abstract": "Flights from Chicago were canceled after a night of heavy snow. Airport manager Mara Ellingsworth expected runways to reopen by evening.",
+    "keywords": [
+      "snow",
+      "airport",
+      "winter",
+      "airlines"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Hana Kirishawa",
+      "Beatriz Solvanne"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-14T16:58:49.217Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "hazard": "Snow",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1166",
+    "type": "Sports",
+    "title": "Tennis open begins in New York under new rules",
+    "abstract": "Matches at the New York open will use a shorter tie-break this year. Tobias Renkfeld said the change would help players recover between rounds.",
+    "keywords": [
+      "tennis",
+      "final",
+      "umpires",
+      "crowd",
+      "rules"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-14T06:21:08.341Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "sport": "Tennis"
+    }
+  },
+  {
+    "id": "NR-1165",
+    "type": "Sports",
+    "title": "Tennis open begins in Manchester under new rules",
+    "abstract": "Matches at the Manchester open will use a shorter tie-break this year. Yuki Harunobe said the change would help players recover between rounds.",
+    "keywords": [
+      "crowd",
+      "tennis",
+      "injuries",
+      "players",
+      "rules"
+    ],
+    "priority": "low",
+    "people": [
+      "Yuki Harunobe",
+      "Desmond Achterby"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-14T01:18:44.128Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "sport": "Tennis"
+    }
+  },
+  {
+    "id": "NR-1164",
+    "type": "Health",
+    "title": "Clean air zone cuts asthma visits in Tokyo",
+    "abstract": "Hospital visits for asthma have dropped since Tokyo limited older cars. Yuki Harunobe said children had benefited the most.",
+    "keywords": [
+      "cars",
+      "traffic",
+      "asthma",
+      "pollution"
+    ],
+    "priority": "low",
+    "people": [
+      "Yuki Harunobe"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-13T23:19:41.145Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "healthTopic": "Air quality"
+    }
+  },
+  {
+    "id": "NR-1163",
+    "type": "Weather",
+    "title": "Wildfire spreads through remote forest",
+    "abstract": "A wildfire has burned through forest far from the nearest town. Tobias Renkfeld, who is leading the crews, said wind was the main concern.",
+    "keywords": [
+      "smoke",
+      "firefighters",
+      "rescue",
+      "wildfire"
+    ],
+    "priority": "high",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-13T05:42:23.151Z",
+    "location": {
+      "name": null,
+      "lat": 49.32,
+      "lon": 3.8
+    },
+    "details": {
+      "hazard": "Wildfire",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1162",
+    "type": "Politics",
+    "title": "Transit funding inquiry opens in Manchester",
+    "abstract": "A public inquiry will examine how money for rail upgrades was spent. Lucian Thornquist is expected to give evidence in Manchester next week.",
+    "keywords": [
+      "inquiry",
+      "budget",
+      "transit",
+      "contracts"
+    ],
+    "priority": "low",
+    "people": [
+      "Lucian Thornquist"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-13T00:43:39.103Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "policyArea": "Transport",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1161",
+    "type": "Science",
+    "title": "Moderate earthquake recorded",
+    "abstract": "Sensors picked up a moderate earthquake away from populated areas. Seismologist Winston Aldergate said no damage had been reported.",
+    "keywords": [
+      "sensors",
+      "geology",
+      "tremors",
+      "research"
+    ],
+    "priority": "low",
+    "people": [
+      "Winston Aldergate",
+      "Tobias Renkfeld"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-12T12:42:30.313Z",
+    "location": {
+      "name": null,
+      "lat": 39.51,
+      "lon": -2.17
+    },
+    "details": {
+      "field": "Geology"
+    }
+  },
+  {
+    "id": "NR-1160",
+    "type": "Weather",
+    "title": "Storm strengthens over open water",
+    "abstract": "Forecasters are tracking a storm that gained strength overnight. Mara Ellingsworth said ships in the area had been told to change course.",
+    "keywords": [
+      "satellite",
+      "wind",
+      "ocean",
+      "ships"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Callum Strathbrook",
+      "Ines Cordovane"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-12T06:00:22.397Z",
+    "location": {
+      "name": null,
+      "lat": -33.05,
+      "lon": 16.77
+    },
+    "details": {
+      "hazard": "Storm",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1159",
+    "type": "Politics",
+    "title": "Climate bill divides lawmakers in Nairobi",
+    "abstract": "A bill to cut emissions from buildings has split the governing coalition. Mara Ellingsworth urged colleagues in Nairobi to accept a slower timetable.",
+    "keywords": [
+      "legislation",
+      "emissions",
+      "climate",
+      "targets",
+      "coalition"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Yuki Harunobe",
+      "Sinead Corrowan"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-12T01:44:21.951Z",
+    "location": {
+      "name": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82
+    },
+    "details": {
+      "policyArea": "Climate",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1158",
+    "type": "Business",
+    "title": "Shares slide after Paris bank warns on profit",
+    "abstract": "Shares in a Paris bank fell sharply after it warned that profit would miss forecasts. Tobias Renkfeld, its finance chief, blamed rising loan losses.",
+    "keywords": [
+      "regulators",
+      "shares",
+      "investors",
+      "loans",
+      "inflation"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld",
+      "Greta Lindqvarn",
+      "Mara Ellingsworth"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-11T01:03:40.845Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "industry": "Finance"
+    }
+  },
+  {
+    "id": "NR-1157",
+    "type": "Arts",
+    "title": "Novel set in Tokyo wins book prize",
+    "abstract": "Mara Ellingsworth has won a major prize for a novel set in the back streets of Tokyo. Judges praised its humor and its sense of place.",
+    "keywords": [
+      "prize",
+      "novel",
+      "judges",
+      "readers"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-10T02:48:16.777Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "artForm": "Literature"
+    }
+  },
+  {
+    "id": "NR-1156",
+    "type": "Sports",
+    "title": "Star player signs with Berlin club",
+    "abstract": "Beatriz Solvanne has signed a three-year contract with a club in Berlin. The transfer ends a summer of speculation about the forward's future.",
+    "keywords": [
+      "supporters",
+      "club",
+      "agent",
+      "transfer"
+    ],
+    "priority": "medium",
+    "people": [
+      "Beatriz Solvanne",
+      "Priya Valmonde",
+      "Tobias Renkfeld"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-09T16:03:54.594Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1155",
+    "type": "Business",
+    "title": "Rail strike disrupts Toronto commuters",
+    "abstract": "Train services around Toronto were cut to a third as staff walked out over pay. Union leader Beatriz Solvanne said further strikes were planned.",
+    "keywords": [
+      "commuters",
+      "wages",
+      "union",
+      "transit",
+      "strike"
+    ],
+    "priority": "medium",
+    "people": [
+      "Beatriz Solvanne",
+      "Hana Kirishawa",
+      "Anton Dvorsakov"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-08T17:06:38.549Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "industry": "Transport"
+    }
+  },
+  {
+    "id": "NR-1154",
+    "type": "Science",
+    "title": "Ancient settlement found under Los Angeles car park",
+    "abstract": "Archaeologists in Los Angeles have uncovered homes from a settlement two thousand years old. Tobias Renkfeld said the pottery points to long-distance trade.",
+    "keywords": [
+      "pottery",
+      "settlement",
+      "archaeology",
+      "trade",
+      "heritage"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld",
+      "Ines Cordovane"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-08T05:20:12.741Z",
+    "location": {
+      "name": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    "details": {
+      "field": "Archaeology"
+    }
+  },
+  {
+    "id": "NR-1153",
+    "type": "Weather",
+    "title": "Heat wave strains power supply in Toronto",
+    "abstract": "Demand for cooling pushed the Toronto power grid close to its limit. Greta Lindqvarn said the city would open public cooling centers.",
+    "keywords": [
+      "climate",
+      "heatwave",
+      "energy",
+      "temperature"
+    ],
+    "priority": "low",
+    "people": [
+      "Greta Lindqvarn",
+      "Leonie Vasserman",
+      "Kwame Osterfield"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-08T04:43:04.893Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "hazard": "Heat wave",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1152",
+    "type": "Business",
+    "title": "Shares slide after Chicago bank warns on profit",
+    "abstract": "Shares in a Chicago bank fell sharply after it warned that profit would miss forecasts. Priya Valmonde, its finance chief, blamed rising loan losses.",
+    "keywords": [
+      "loans",
+      "regulators",
+      "inflation",
+      "shares",
+      "markets"
+    ],
+    "priority": "low",
+    "people": [
+      "Priya Valmonde",
+      "Leonie Vasserman",
+      "Callum Strathbrook"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-07T20:11:54.095Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "industry": "Finance"
+    }
+  },
+  {
+    "id": "NR-1151",
+    "type": "Health",
+    "title": "Nurses in Manchester vote on new contract",
+    "abstract": "Nurses in Manchester will vote on a contract that limits night shifts. Leonie Vasserman, who speaks for the union, said safe staffing was the main issue.",
+    "keywords": [
+      "hospital",
+      "staffing",
+      "patients",
+      "union"
+    ],
+    "priority": "low",
+    "people": [
+      "Leonie Vasserman"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-07T16:25:57.064Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "healthTopic": "Workforce"
+    }
+  },
+  {
+    "id": "NR-1150",
+    "type": "Sports",
+    "title": "Solo sailor passes halfway point",
+    "abstract": "Ines Cordovane has passed the halfway point of a solo voyage. The sailor reported a broken rudder but plans to continue.",
+    "keywords": [
+      "sailing",
+      "sponsors",
+      "safety",
+      "ocean",
+      "ships"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-07T08:20:12.448Z",
+    "location": {
+      "name": null,
+      "lat": 48.5,
+      "lon": 1.94
+    },
+    "details": {
+      "sport": "Sailing"
+    }
+  },
+  {
+    "id": "NR-1149",
+    "type": "Weather",
+    "title": "Snow closes Toronto airport",
+    "abstract": "Flights from Toronto were canceled after a night of heavy snow. Airport manager Tobias Renkfeld expected runways to reopen by evening.",
+    "keywords": [
+      "flights",
+      "winter",
+      "travelers",
+      "airlines"
+    ],
+    "priority": "high",
+    "people": [
+      "Tobias Renkfeld",
+      "Hana Kirishawa",
+      "Omar Belhadine"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-12-06T12:03:48.949Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "hazard": "Snow",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1148",
+    "type": "Weather",
+    "title": "Storm brings flooding to Mumbai",
+    "abstract": "Heavy rain flooded streets and closed schools in Mumbai. Emergency chief Noor Hashemira asked residents to avoid travel overnight.",
+    "keywords": [
+      "rain",
+      "storm",
+      "rescue",
+      "drainage"
+    ],
+    "priority": "medium",
+    "people": [
+      "Noor Hashemira"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-06T11:53:07.866Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "hazard": "Flood",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1147",
+    "type": "Arts",
+    "title": "London film festival opens with a debut",
+    "abstract": "The London film festival opened with a first feature by Leonie Vasserman. The drama follows three sisters who inherit a failing cinema.",
+    "keywords": [
+      "cinema",
+      "audience",
+      "festival",
+      "director",
+      "film"
+    ],
+    "priority": "medium",
+    "people": [
+      "Leonie Vasserman",
+      "Rafael Montequina",
+      "Noor Hashemira"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-06T06:12:05.760Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "artForm": "Film"
+    }
+  },
+  {
+    "id": "NR-1146",
+    "type": "Weather",
+    "title": "Heat wave strains power supply in Seoul",
+    "abstract": "Demand for cooling pushed the Seoul power grid close to its limit. Mara Ellingsworth said the city would open public cooling centers.",
+    "keywords": [
+      "heatwave",
+      "temperature",
+      "water",
+      "climate"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-12-06T03:11:44.566Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "hazard": "Heat wave",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1145",
+    "type": "Health",
+    "title": "Flu cases climb in Paris",
+    "abstract": "Doctors in Paris are treating twice as many flu cases as last winter. Health officer Rafael Montequina urged older residents to get a vaccine.",
+    "keywords": [
+      "hospital",
+      "nurses",
+      "outbreak",
+      "patients"
+    ],
+    "priority": "medium",
+    "people": [
+      "Rafael Montequina"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-05T07:45:27.464Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "healthTopic": "Infectious disease"
+    }
+  },
+  {
+    "id": "NR-1144",
+    "type": "Politics",
+    "title": "Manchester council approves housing budget",
+    "abstract": "Councillors in Manchester passed a budget that puts new money into affordable housing. Mara Ellingsworth, who led the negotiations, called the vote a turning point after months of delay.",
+    "keywords": [
+      "vote",
+      "tenants",
+      "council",
+      "budget",
+      "housing"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Greta Lindqvarn"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-05T06:27:32.863Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "policyArea": "Housing",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1143",
+    "type": "Arts",
+    "title": "Orchestra in New York names new conductor",
+    "abstract": "Mara Ellingsworth will lead the New York orchestra from next season. The conductor plans free concerts in schools across the city.",
+    "keywords": [
+      "concert",
+      "conductor",
+      "donors",
+      "festival"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-03T17:27:52.147Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "artForm": "Music"
+    }
+  },
+  {
+    "id": "NR-1142",
+    "type": "Health",
+    "title": "Toronto hospital opens early diagnosis center",
+    "abstract": "A hospital in Toronto has opened a center to speed up cancer diagnosis. Mara Ellingsworth said most patients would have results within a week.",
+    "keywords": [
+      "cancer",
+      "diagnosis",
+      "nurses",
+      "screening",
+      "hospital"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-03T14:55:38.624Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "healthTopic": "Cancer care"
+    }
+  },
+  {
+    "id": "NR-1141",
+    "type": "Politics",
+    "title": "Voters in Tokyo head to the polls",
+    "abstract": "Polling stations opened early in Tokyo for a closely watched election. Campaigners for Omar Belhadine said turnout would decide the result.",
+    "keywords": [
+      "vote",
+      "ballots",
+      "turnout",
+      "candidates"
+    ],
+    "priority": "low",
+    "people": [
+      "Omar Belhadine"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-12-03T11:19:00.619Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "policyArea": "Elections",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1140",
+    "type": "Weather",
+    "title": "Heat wave strains power supply in Chicago",
+    "abstract": "Demand for cooling pushed the Chicago power grid close to its limit. Tobias Renkfeld said the city would open public cooling centers.",
+    "keywords": [
+      "temperature",
+      "hospital",
+      "energy",
+      "electricity",
+      "climate"
+    ],
+    "priority": "high",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-12-02T11:43:30.505Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "hazard": "Heat wave",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1139",
+    "type": "Health",
+    "title": "Flu cases climb in Mumbai",
+    "abstract": "Doctors in Mumbai are treating twice as many flu cases as last winter. Health officer Greta Lindqvarn urged older residents to get a vaccine.",
+    "keywords": [
+      "outbreak",
+      "hospital",
+      "nurses",
+      "winter"
+    ],
+    "priority": "medium",
+    "people": [
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-02T06:06:09.511Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "healthTopic": "Infectious disease"
+    }
+  },
+  {
+    "id": "NR-1138",
+    "type": "Health",
+    "title": "Cape Town hospital opens early diagnosis center",
+    "abstract": "A hospital in Cape Town has opened a center to speed up cancer diagnosis. Winston Aldergate said most patients would have results within a week.",
+    "keywords": [
+      "screening",
+      "diagnosis",
+      "cancer",
+      "nurses",
+      "research"
+    ],
+    "priority": "medium",
+    "people": [
+      "Winston Aldergate",
+      "Beatriz Solvanne",
+      "Priya Valmonde"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-12-01T02:02:24.540Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "healthTopic": "Cancer care"
+    }
+  },
+  {
+    "id": "NR-1137",
+    "type": "Science",
+    "title": "Mumbai lab grows coral that resists heat",
+    "abstract": "Researchers in Mumbai have bred coral that survives warmer water. Omar Belhadine said field trials would begin within a year.",
+    "keywords": [
+      "laboratory",
+      "climate",
+      "ocean",
+      "conservation",
+      "research"
+    ],
+    "priority": "medium",
+    "people": [
+      "Omar Belhadine",
+      "Yuki Harunobe"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-11-30T14:49:55.671Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "field": "Marine biology"
+    }
+  },
+  {
+    "id": "NR-1136",
+    "type": "Arts",
+    "title": "Theater reopens in New York after restoration",
+    "abstract": "A century-old theater in New York has reopened after a long restoration. Tobias Renkfeld will direct the first production, a new comedy.",
+    "keywords": [
+      "audience",
+      "heritage",
+      "director",
+      "theater",
+      "restoration"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-30T06:47:05.081Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "artForm": "Theater"
+    }
+  },
+  {
+    "id": "NR-1135",
+    "type": "Science",
+    "title": "New York lab grows coral that resists heat",
+    "abstract": "Researchers in New York have bred coral that survives warmer water. Anton Dvorsakov said field trials would begin within a year.",
+    "keywords": [
+      "temperature",
+      "research",
+      "ocean",
+      "climate"
+    ],
+    "priority": "medium",
+    "people": [
+      "Anton Dvorsakov"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-30T06:37:46.738Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "field": "Marine biology"
+    }
+  },
+  {
+    "id": "NR-1134",
+    "type": "Business",
+    "title": "Rail strike disrupts Chicago commuters",
+    "abstract": "Train services around Chicago were cut to a third as staff walked out over pay. Union leader Leonie Vasserman said further strikes were planned.",
+    "keywords": [
+      "wages",
+      "commuters",
+      "strike",
+      "negotiators",
+      "railway"
+    ],
+    "priority": "medium",
+    "people": [
+      "Leonie Vasserman",
+      "Tobias Renkfeld"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-29T18:06:54.878Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "industry": "Transport"
+    }
+  },
+  {
+    "id": "NR-1133",
+    "type": "Arts",
+    "title": "Lost painting goes on show in Madrid",
+    "abstract": "A painting missing for eighty years has gone on display in Madrid. Curator Priya Valmonde traced it through a set of old auction records.",
+    "keywords": [
+      "restoration",
+      "heritage",
+      "collectors",
+      "curator"
+    ],
+    "priority": "high",
+    "people": [
+      "Priya Valmonde",
+      "Omar Belhadine"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-29T16:11:47.027Z",
+    "location": {
+      "name": "Madrid",
+      "lat": 40.42,
+      "lon": -3.7
+    },
+    "details": {
+      "artForm": "Visual art"
+    }
+  },
+  {
+    "id": "NR-1132",
+    "type": "Politics",
+    "title": "Trade talks resume in Sydney",
+    "abstract": "Negotiators returned to Sydney to restart talks on tariffs. Callum Strathbrook said a deal on farm goods was within reach.",
+    "keywords": [
+      "trade",
+      "negotiators",
+      "diplomacy",
+      "exports",
+      "farmers"
+    ],
+    "priority": "high",
+    "people": [
+      "Callum Strathbrook"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-29T06:09:45.906Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "policyArea": "Trade",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1131",
+    "type": "Business",
+    "title": "Rail strike disrupts Washington commuters",
+    "abstract": "Train services around Washington were cut to a third as staff walked out over pay. Union leader Mara Ellingsworth said further strikes were planned.",
+    "keywords": [
+      "transit",
+      "strike",
+      "wages",
+      "jobs"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Sinead Corrowan"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-29T03:26:56.496Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "industry": "Transport"
+    }
+  },
+  {
+    "id": "NR-1130",
+    "type": "Sports",
+    "title": "Late goal sends Washington into the final",
+    "abstract": "A goal in stoppage time gave Washington a place in the final. Captain Priya Valmonde praised a defense that held firm for most of the second half.",
+    "keywords": [
+      "goal",
+      "final",
+      "stadium",
+      "penalty",
+      "defense"
+    ],
+    "priority": "low",
+    "people": [
+      "Priya Valmonde",
+      "Rafael Montequina"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-28T17:39:31.867Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1129",
+    "type": "Health",
+    "title": "Nurses in Berlin vote on new contract",
+    "abstract": "Nurses in Berlin will vote on a contract that limits night shifts. Beatriz Solvanne, who speaks for the union, said safe staffing was the main issue.",
+    "keywords": [
+      "wages",
+      "contract",
+      "patients",
+      "vote"
+    ],
+    "priority": "medium",
+    "people": [
+      "Beatriz Solvanne",
+      "Yuki Harunobe",
+      "Amara Nwosuke"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-28T01:22:05.470Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "healthTopic": "Workforce"
+    }
+  },
+  {
+    "id": "NR-1128",
+    "type": "Politics",
+    "title": "Sydney council approves housing budget",
+    "abstract": "Councillors in Sydney passed a budget that puts new money into affordable housing. Tobias Renkfeld, who led the negotiations, called the vote a turning point after months of delay.",
+    "keywords": [
+      "tenants",
+      "taxes",
+      "vote",
+      "budget"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-27T09:54:29.744Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "policyArea": "Housing",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1127",
+    "type": "Business",
+    "title": "Shares slide after Cape Town bank warns on profit",
+    "abstract": "Shares in a Cape Town bank fell sharply after it warned that profit would miss forecasts. Ines Cordovane, its finance chief, blamed rising loan losses.",
+    "keywords": [
+      "profit",
+      "investors",
+      "inflation",
+      "regulators",
+      "shares"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane",
+      "Leonie Vasserman"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-27T06:15:09.649Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "industry": "Finance"
+    }
+  },
+  {
+    "id": "NR-1126",
+    "type": "Arts",
+    "title": "Theater reopens in Washington after restoration",
+    "abstract": "A century-old theater in Washington has reopened after a long restoration. Anton Dvorsakov will direct the first production, a new comedy.",
+    "keywords": [
+      "heritage",
+      "architecture",
+      "donors",
+      "director"
+    ],
+    "priority": "low",
+    "people": [
+      "Anton Dvorsakov",
+      "Amara Nwosuke"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-27T04:26:14.192Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "artForm": "Theater"
+    }
+  },
+  {
+    "id": "NR-1125",
+    "type": "Business",
+    "title": "Shares slide after London bank warns on profit",
+    "abstract": "Shares in a London bank fell sharply after it warned that profit would miss forecasts. Mara Ellingsworth, its finance chief, blamed rising loan losses.",
+    "keywords": [
+      "markets",
+      "regulators",
+      "shares",
+      "bank"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Noor Hashemira",
+      "Callum Strathbrook"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-26T17:26:45.589Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "industry": "Finance"
+    }
+  },
+  {
+    "id": "NR-1124",
+    "type": "Arts",
+    "title": "Lost painting goes on show in São Paulo",
+    "abstract": "A painting missing for eighty years has gone on display in São Paulo. Curator Tobias Renkfeld traced it through a set of old auction records.",
+    "keywords": [
+      "heritage",
+      "auction",
+      "painting",
+      "exhibition"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-26T11:20:12.366Z",
+    "location": {
+      "name": "São Paulo",
+      "lat": -23.55,
+      "lon": -46.63
+    },
+    "details": {
+      "artForm": "Visual art"
+    }
+  },
+  {
+    "id": "NR-1123",
+    "type": "Health",
+    "title": "Clean air zone cuts asthma visits in Toronto",
+    "abstract": "Hospital visits for asthma have dropped since Toronto limited older cars. Ines Cordovane said children had benefited the most.",
+    "keywords": [
+      "pollution",
+      "cars",
+      "emissions",
+      "children",
+      "asthma"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane",
+      "Callum Strathbrook"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-26T04:05:16.573Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "healthTopic": "Air quality"
+    }
+  },
+  {
+    "id": "NR-1122",
+    "type": "Politics",
+    "title": "Climate bill divides lawmakers in Chicago",
+    "abstract": "A bill to cut emissions from buildings has split the governing coalition. Mara Ellingsworth urged colleagues in Chicago to accept a slower timetable.",
+    "keywords": [
+      "targets",
+      "vote",
+      "legislation",
+      "coalition"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-25T08:26:14.180Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "policyArea": "Climate",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1121",
+    "type": "Science",
+    "title": "Telescope team in Boston spots distant planet",
+    "abstract": "Astronomers in Boston have found a rocky planet orbiting a dim star. Mara Ellingsworth, who led the study, said its size was close to Earth's.",
+    "keywords": [
+      "data",
+      "astronomy",
+      "orbit",
+      "planet"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Lucian Thornquist",
+      "Desmond Achterby"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-25T03:37:52.031Z",
+    "location": {
+      "name": "Boston",
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    "details": {
+      "field": "Astronomy"
+    }
+  },
+  {
+    "id": "NR-1120",
+    "type": "Business",
+    "title": "Chip maker plans factory near London",
+    "abstract": "A chip maker will build a factory outside London, creating about two thousand jobs. Chief executive Ines Cordovane said construction would start in spring.",
+    "keywords": [
+      "jobs",
+      "investment",
+      "factory",
+      "semiconductors",
+      "exports"
+    ],
+    "priority": "high",
+    "people": [
+      "Ines Cordovane",
+      "Beatriz Solvanne",
+      "Yuki Harunobe"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-24T17:55:06.155Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "industry": "Technology"
+    }
+  },
+  {
+    "id": "NR-1119",
+    "type": "Health",
+    "title": "Nurses in Chicago vote on new contract",
+    "abstract": "Nurses in Chicago will vote on a contract that limits night shifts. Amara Nwosuke, who speaks for the union, said safe staffing was the main issue.",
+    "keywords": [
+      "nurses",
+      "vote",
+      "staffing",
+      "hospital"
+    ],
+    "priority": "medium",
+    "people": [
+      "Amara Nwosuke"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-24T12:34:18.450Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "healthTopic": "Workforce"
+    }
+  },
+  {
+    "id": "NR-1118",
+    "type": "Weather",
+    "title": "Storm strengthens over open water",
+    "abstract": "Forecasters are tracking a storm that gained strength overnight. Priya Valmonde said ships in the area had been told to change course.",
+    "keywords": [
+      "ocean",
+      "rescue",
+      "storm",
+      "ships"
+    ],
+    "priority": "high",
+    "people": [
+      "Priya Valmonde",
+      "Desmond Achterby",
+      "Yuki Harunobe"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-24T12:17:49.921Z",
+    "location": {
+      "name": null,
+      "lat": 32.45,
+      "lon": -118.97
+    },
+    "details": {
+      "hazard": "Storm",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1117",
+    "type": "Science",
+    "title": "Robot surgeon passes early trial in Toronto",
+    "abstract": "A robot completed simple operations without help in a trial in Toronto. Beatriz Solvanne cautioned that wider use was still years away.",
+    "keywords": [
+      "software",
+      "surgery",
+      "hospital",
+      "research",
+      "patients"
+    ],
+    "priority": "low",
+    "people": [
+      "Beatriz Solvanne",
+      "Kwame Osterfield",
+      "Noor Hashemira"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-24T08:34:01.478Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "field": "Robotics"
+    }
+  },
+  {
+    "id": "NR-1116",
+    "type": "Weather",
+    "title": "Storm strengthens over open water",
+    "abstract": "Forecasters are tracking a storm that gained strength overnight. Hana Kirishawa said ships in the area had been told to change course.",
+    "keywords": [
+      "rescue",
+      "ocean",
+      "storm",
+      "satellite"
+    ],
+    "priority": "low",
+    "people": [
+      "Hana Kirishawa",
+      "Anton Dvorsakov",
+      "Tobias Renkfeld"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-11-24T07:01:44.766Z",
+    "location": {
+      "name": null,
+      "lat": 36.52,
+      "lon": 140.79
+    },
+    "details": {
+      "hazard": "Storm",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1115",
+    "type": "Weather",
+    "title": "Wildfire spreads through remote forest",
+    "abstract": "A wildfire has burned through forest far from the nearest town. Mara Ellingsworth, who is leading the crews, said wind was the main concern.",
+    "keywords": [
+      "forest",
+      "wind",
+      "smoke",
+      "climate"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-23T19:46:45.407Z",
+    "location": {
+      "name": null,
+      "lat": 58.02,
+      "lon": -1.85
+    },
+    "details": {
+      "hazard": "Wildfire",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1114",
+    "type": "Politics",
+    "title": "Climate bill divides lawmakers in Tokyo",
+    "abstract": "A bill to cut emissions from buildings has split the governing coalition. Yuki Harunobe urged colleagues in Tokyo to accept a slower timetable.",
+    "keywords": [
+      "vote",
+      "energy",
+      "targets",
+      "coalition"
+    ],
+    "priority": "medium",
+    "people": [
+      "Yuki Harunobe",
+      "Lucian Thornquist"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-23T07:25:31.538Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "policyArea": "Climate",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1113",
+    "type": "Health",
+    "title": "Boston hospital opens early diagnosis center",
+    "abstract": "A hospital in Boston has opened a center to speed up cancer diagnosis. Mara Ellingsworth said most patients would have results within a week.",
+    "keywords": [
+      "hospital",
+      "cancer",
+      "nurses",
+      "diagnosis",
+      "research"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Hana Kirishawa"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-22T23:31:36.717Z",
+    "location": {
+      "name": "Boston",
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    "details": {
+      "healthTopic": "Cancer care"
+    }
+  },
+  {
+    "id": "NR-1112",
+    "type": "Science",
+    "title": "Telescope team in Manchester spots distant planet",
+    "abstract": "Astronomers in Manchester have found a rocky planet orbiting a dim star. Ines Cordovane, who led the study, said its size was close to Earth's.",
+    "keywords": [
+      "data",
+      "satellite",
+      "orbit",
+      "astronomy"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane",
+      "Leonie Vasserman",
+      "Noor Hashemira"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-22T19:38:09.397Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "field": "Astronomy"
+    }
+  },
+  {
+    "id": "NR-1111",
+    "type": "Arts",
+    "title": "Theater reopens in Brussels after restoration",
+    "abstract": "A century-old theater in Brussels has reopened after a long restoration. Sinead Corrowan will direct the first production, a new comedy.",
+    "keywords": [
+      "actors",
+      "audience",
+      "architecture",
+      "director",
+      "donors"
+    ],
+    "priority": "high",
+    "people": [
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-22T03:28:48.412Z",
+    "location": {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35
+    },
+    "details": {
+      "artForm": "Theater"
+    }
+  },
+  {
+    "id": "NR-1110",
+    "type": "Politics",
+    "title": "Voters in Washington head to the polls",
+    "abstract": "Polling stations opened early in Washington for a closely watched election. Campaigners for Tobias Renkfeld said turnout would decide the result.",
+    "keywords": [
+      "coalition",
+      "turnout",
+      "ballots",
+      "candidates"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld",
+      "Priya Valmonde",
+      "Ines Cordovane"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-21T19:44:59.185Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "policyArea": "Elections",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1109",
+    "type": "Weather",
+    "title": "Heat wave strains power supply in São Paulo",
+    "abstract": "Demand for cooling pushed the São Paulo power grid close to its limit. Anton Dvorsakov said the city would open public cooling centers.",
+    "keywords": [
+      "energy",
+      "electricity",
+      "water",
+      "temperature",
+      "heatwave"
+    ],
+    "priority": "high",
+    "people": [
+      "Anton Dvorsakov",
+      "Priya Valmonde",
+      "Noor Hashemira"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-21T19:03:39.577Z",
+    "location": {
+      "name": "São Paulo",
+      "lat": -23.55,
+      "lon": -46.63
+    },
+    "details": {
+      "hazard": "Heat wave",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1108",
+    "type": "Sports",
+    "title": "Marathon record falls in Los Angeles",
+    "abstract": "Noor Hashemira broke the course record at the Los Angeles marathon in cool, still weather. Organizers said it was the largest field in the race's history.",
+    "keywords": [
+      "marathon",
+      "medal",
+      "weather",
+      "race",
+      "record"
+    ],
+    "priority": "high",
+    "people": [
+      "Noor Hashemira",
+      "Kwame Osterfield",
+      "Rafael Montequina"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-21T11:08:37.154Z",
+    "location": {
+      "name": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    "details": {
+      "sport": "Athletics"
+    }
+  },
+  {
+    "id": "NR-1107",
+    "type": "Business",
+    "title": "Shares slide after Washington bank warns on profit",
+    "abstract": "Shares in a Washington bank fell sharply after it warned that profit would miss forecasts. Beatriz Solvanne, its finance chief, blamed rising loan losses.",
+    "keywords": [
+      "shares",
+      "investors",
+      "bank",
+      "profit"
+    ],
+    "priority": "medium",
+    "people": [
+      "Beatriz Solvanne",
+      "Yuki Harunobe",
+      "Desmond Achterby"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-21T03:33:41.026Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "industry": "Finance"
+    }
+  },
+  {
+    "id": "NR-1106",
+    "type": "Politics",
+    "title": "Climate bill divides lawmakers in Berlin",
+    "abstract": "A bill to cut emissions from buildings has split the governing coalition. Mara Ellingsworth urged colleagues in Berlin to accept a slower timetable.",
+    "keywords": [
+      "legislation",
+      "vote",
+      "climate",
+      "emissions",
+      "energy"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-20T07:14:38.230Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "policyArea": "Climate",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1105",
+    "type": "Weather",
+    "title": "Storm strengthens over open water",
+    "abstract": "Forecasters are tracking a storm that gained strength overnight. Greta Lindqvarn said ships in the area had been told to change course.",
+    "keywords": [
+      "rescue",
+      "wind",
+      "storm",
+      "satellite",
+      "rain"
+    ],
+    "priority": "high",
+    "people": [
+      "Greta Lindqvarn",
+      "Hana Kirishawa",
+      "Rafael Montequina"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-11-19T19:09:36.037Z",
+    "location": {
+      "name": null,
+      "lat": 37.98,
+      "lon": -75.55
+    },
+    "details": {
+      "hazard": "Storm",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1104",
+    "type": "Politics",
+    "title": "Trade talks resume in Boston",
+    "abstract": "Negotiators returned to Boston to restart talks on tariffs. Mara Ellingsworth said a deal on farm goods was within reach.",
+    "keywords": [
+      "negotiators",
+      "tariffs",
+      "treaty",
+      "diplomacy",
+      "exports"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Desmond Achterby",
+      "Lucian Thornquist"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-11-19T09:04:04.667Z",
+    "location": {
+      "name": "Boston",
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    "details": {
+      "policyArea": "Trade",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1103",
+    "type": "Politics",
+    "title": "Transit funding inquiry opens in Berlin",
+    "abstract": "A public inquiry will examine how money for rail upgrades was spent. Priya Valmonde is expected to give evidence in Berlin next week.",
+    "keywords": [
+      "auditors",
+      "taxes",
+      "budget",
+      "contracts"
+    ],
+    "priority": "high",
+    "people": [
+      "Priya Valmonde",
+      "Omar Belhadine"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-19T04:15:44.282Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "policyArea": "Transport",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1102",
+    "type": "Science",
+    "title": "Moderate earthquake recorded",
+    "abstract": "Sensors picked up a moderate earthquake away from populated areas. Seismologist Mara Ellingsworth said no damage had been reported.",
+    "keywords": [
+      "data",
+      "earthquake",
+      "safety",
+      "geology",
+      "rescue"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Yuki Harunobe"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-18T17:51:17.756Z",
+    "location": {
+      "name": null,
+      "lat": 36.71,
+      "lon": 142.15
+    },
+    "details": {
+      "field": "Geology"
+    }
+  },
+  {
+    "id": "NR-1101",
+    "type": "Business",
+    "title": "Tourism rebounds in Berlin",
+    "abstract": "Hotels in Berlin report their busiest season in five years. Yuki Harunobe of the visitors' bureau said long-haul travelers had returned.",
+    "keywords": [
+      "airlines",
+      "jobs",
+      "hotels",
+      "investment",
+      "inflation"
+    ],
+    "priority": "low",
+    "people": [
+      "Yuki Harunobe"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-18T09:49:55.889Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "industry": "Tourism"
+    }
+  },
+  {
+    "id": "NR-1100",
+    "type": "Health",
+    "title": "Mumbai hospital opens early diagnosis center",
+    "abstract": "A hospital in Mumbai has opened a center to speed up cancer diagnosis. Beatriz Solvanne said most patients would have results within a week.",
+    "keywords": [
+      "funding",
+      "hospital",
+      "diagnosis",
+      "cancer"
+    ],
+    "priority": "low",
+    "people": [
+      "Beatriz Solvanne",
+      "Ines Cordovane",
+      "Desmond Achterby"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-18T05:06:33.509Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "healthTopic": "Cancer care"
+    }
+  },
+  {
+    "id": "NR-1099",
+    "type": "Sports",
+    "title": "Marathon record falls in Seoul",
+    "abstract": "Omar Belhadine broke the course record at the Seoul marathon in cool, still weather. Organizers said it was the largest field in the race's history.",
+    "keywords": [
+      "race",
+      "training",
+      "marathon",
+      "record"
+    ],
+    "priority": "high",
+    "people": [
+      "Omar Belhadine"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-17T17:57:24.820Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "sport": "Athletics"
+    }
+  },
+  {
+    "id": "NR-1098",
+    "type": "Politics",
+    "title": "Transit funding inquiry opens in Paris",
+    "abstract": "A public inquiry will examine how money for rail upgrades was spent. Noor Hashemira is expected to give evidence in Paris next week.",
+    "keywords": [
+      "railway",
+      "evidence",
+      "taxes",
+      "inquiry",
+      "transit"
+    ],
+    "priority": "low",
+    "people": [
+      "Noor Hashemira",
+      "Priya Valmonde"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-17T17:00:59.967Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "policyArea": "Transport",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1097",
+    "type": "Health",
+    "title": "Nurses in Brussels vote on new contract",
+    "abstract": "Nurses in Brussels will vote on a contract that limits night shifts. Kwame Osterfield, who speaks for the union, said safe staffing was the main issue.",
+    "keywords": [
+      "union",
+      "wages",
+      "nurses",
+      "vote",
+      "staffing"
+    ],
+    "priority": "low",
+    "people": [
+      "Kwame Osterfield"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-17T09:21:25.054Z",
+    "location": {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35
+    },
+    "details": {
+      "healthTopic": "Workforce"
+    }
+  },
+  {
+    "id": "NR-1096",
+    "type": "Sports",
+    "title": "Tennis open begins in London under new rules",
+    "abstract": "Matches at the London open will use a shorter tie-break this year. Ines Cordovane said the change would help players recover between rounds.",
+    "keywords": [
+      "tournament",
+      "rules",
+      "injuries",
+      "final",
+      "crowd"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-17T02:35:49.448Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "sport": "Tennis"
+    }
+  },
+  {
+    "id": "NR-1095",
+    "type": "Sports",
+    "title": "Brussels bids to host summer games",
+    "abstract": "Officials in Brussels presented plans for new venues and an athletes' village. Desmond Achterby, who chairs the bid, said existing stadiums would cut the cost.",
+    "keywords": [
+      "olympics",
+      "stadium",
+      "tourism",
+      "venues"
+    ],
+    "priority": "medium",
+    "people": [
+      "Desmond Achterby"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-16T22:31:44.849Z",
+    "location": {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35
+    },
+    "details": {
+      "sport": "Olympics"
+    }
+  },
+  {
+    "id": "NR-1094",
+    "type": "Sports",
+    "title": "Late goal sends Sydney into the final",
+    "abstract": "A goal in stoppage time gave Sydney a place in the final. Captain Anton Dvorsakov praised a defense that held firm for most of the second half.",
+    "keywords": [
+      "stadium",
+      "final",
+      "penalty",
+      "supporters"
+    ],
+    "priority": "medium",
+    "people": [
+      "Anton Dvorsakov",
+      "Greta Lindqvarn"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-16T20:59:55.114Z",
+    "location": {
+      "name": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1093",
+    "type": "Science",
+    "title": "Ancient settlement found under Edinburgh car park",
+    "abstract": "Archaeologists in Edinburgh have uncovered homes from a settlement two thousand years old. Rafael Montequina said the pottery points to long-distance trade.",
+    "keywords": [
+      "excavation",
+      "settlement",
+      "archaeology",
+      "research",
+      "pottery"
+    ],
+    "priority": "medium",
+    "people": [
+      "Rafael Montequina"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-16T16:03:23.005Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "field": "Archaeology"
+    }
+  },
+  {
+    "id": "NR-1092",
+    "type": "Sports",
+    "title": "Late goal sends Toronto into the final",
+    "abstract": "A goal in stoppage time gave Toronto a place in the final. Captain Ines Cordovane praised a defense that held firm for most of the second half.",
+    "keywords": [
+      "coach",
+      "defense",
+      "football",
+      "goal",
+      "final"
+    ],
+    "priority": "low",
+    "people": [
+      "Ines Cordovane",
+      "Desmond Achterby",
+      "Amara Nwosuke"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-16T14:58:47.080Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1091",
+    "type": "Business",
+    "title": "Chip maker plans factory near Paris",
+    "abstract": "A chip maker will build a factory outside Paris, creating about two thousand jobs. Chief executive Mara Ellingsworth said construction would start in spring.",
+    "keywords": [
+      "energy",
+      "exports",
+      "suppliers",
+      "jobs"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Omar Belhadine",
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-16T02:44:00.811Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "industry": "Technology"
+    }
+  },
+  {
+    "id": "NR-1090",
+    "type": "Health",
+    "title": "Flu cases climb in Chicago",
+    "abstract": "Doctors in Chicago are treating twice as many flu cases as last winter. Health officer Desmond Achterby urged older residents to get a vaccine.",
+    "keywords": [
+      "winter",
+      "schools",
+      "outbreak",
+      "hospital",
+      "nurses"
+    ],
+    "priority": "low",
+    "people": [
+      "Desmond Achterby",
+      "Winston Aldergate",
+      "Greta Lindqvarn"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-16T00:53:48.926Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "healthTopic": "Infectious disease"
+    }
+  },
+  {
+    "id": "NR-1089",
+    "type": "Sports",
+    "title": "Paris bids to host summer games",
+    "abstract": "Officials in Paris presented plans for new venues and an athletes' village. Mara Ellingsworth, who chairs the bid, said existing stadiums would cut the cost.",
+    "keywords": [
+      "bid",
+      "athletes",
+      "tourism",
+      "venues",
+      "budget"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Kwame Osterfield"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-15T22:52:37.283Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "sport": "Olympics"
+    }
+  },
+  {
+    "id": "NR-1088",
+    "type": "Sports",
+    "title": "Star player signs with New York club",
+    "abstract": "Sinead Corrowan has signed a three-year contract with a club in New York. The transfer ends a summer of speculation about the forward's future.",
+    "keywords": [
+      "coach",
+      "football",
+      "salary",
+      "transfer",
+      "supporters"
+    ],
+    "priority": "medium",
+    "people": [
+      "Sinead Corrowan",
+      "Omar Belhadine"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-15T20:24:12.245Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1087",
+    "type": "Health",
+    "title": "Flu cases climb in Seoul",
+    "abstract": "Doctors in Seoul are treating twice as many flu cases as last winter. Health officer Mara Ellingsworth urged older residents to get a vaccine.",
+    "keywords": [
+      "hospital",
+      "nurses",
+      "flu",
+      "vaccine"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Greta Lindqvarn",
+      "Omar Belhadine"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-14T17:57:51.770Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "healthTopic": "Infectious disease"
+    }
+  },
+  {
+    "id": "NR-1086",
+    "type": "Sports",
+    "title": "Tennis open begins in São Paulo under new rules",
+    "abstract": "Matches at the São Paulo open will use a shorter tie-break this year. Ines Cordovane said the change would help players recover between rounds.",
+    "keywords": [
+      "final",
+      "tournament",
+      "umpires",
+      "injuries",
+      "crowd"
+    ],
+    "priority": "high",
+    "people": [
+      "Ines Cordovane",
+      "Mara Ellingsworth",
+      "Winston Aldergate"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-11-13T12:19:55.811Z",
+    "location": {
+      "name": "São Paulo",
+      "lat": -23.55,
+      "lon": -46.63
+    },
+    "details": {
+      "sport": "Tennis"
+    }
+  },
+  {
+    "id": "NR-1085",
+    "type": "Arts",
+    "title": "Seoul film festival opens with a debut",
+    "abstract": "The Seoul film festival opened with a first feature by Priya Valmonde. The drama follows three sisters who inherit a failing cinema.",
+    "keywords": [
+      "film",
+      "audience",
+      "awards",
+      "cinema",
+      "festival"
+    ],
+    "priority": "high",
+    "people": [
+      "Priya Valmonde"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-13T06:11:55.869Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "artForm": "Film"
+    }
+  },
+  {
+    "id": "NR-1084",
+    "type": "Politics",
+    "title": "Edinburgh council approves housing budget",
+    "abstract": "Councillors in Edinburgh passed a budget that puts new money into affordable housing. Callum Strathbrook, who led the negotiations, called the vote a turning point after months of delay.",
+    "keywords": [
+      "deficit",
+      "council",
+      "tenants",
+      "taxes",
+      "developers"
+    ],
+    "priority": "medium",
+    "people": [
+      "Callum Strathbrook"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-13T00:35:18.007Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "policyArea": "Housing",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1083",
+    "type": "Science",
+    "title": "Telescope team in Chicago spots distant planet",
+    "abstract": "Astronomers in Chicago have found a rocky planet orbiting a dim star. Ines Cordovane, who led the study, said its size was close to Earth's.",
+    "keywords": [
+      "orbit",
+      "star",
+      "telescope",
+      "research"
+    ],
+    "priority": "high",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-12T21:22:56.986Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "field": "Astronomy"
+    }
+  },
+  {
+    "id": "NR-1082",
+    "type": "Politics",
+    "title": "Trade talks resume in London",
+    "abstract": "Negotiators returned to London to restart talks on tariffs. Hana Kirishawa said a deal on farm goods was within reach.",
+    "keywords": [
+      "diplomacy",
+      "treaty",
+      "tariffs",
+      "negotiators",
+      "exports"
+    ],
+    "priority": "low",
+    "people": [
+      "Hana Kirishawa",
+      "Winston Aldergate",
+      "Amara Nwosuke"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-12T14:51:27.688Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "policyArea": "Trade",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1081",
+    "type": "Business",
+    "title": "Startup from Washington raises money for battery recycling",
+    "abstract": "A young company in Washington has raised funds to recycle batteries from electric cars. Founder Priya Valmonde expects the first plant to open next year.",
+    "keywords": [
+      "factory",
+      "batteries",
+      "energy",
+      "climate"
+    ],
+    "priority": "medium",
+    "people": [
+      "Priya Valmonde"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-12T09:50:23.611Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "industry": "Energy"
+    }
+  },
+  {
+    "id": "NR-1080",
+    "type": "Business",
+    "title": "Chip maker plans factory near Seoul",
+    "abstract": "A chip maker will build a factory outside Seoul, creating about two thousand jobs. Chief executive Tobias Renkfeld said construction would start in spring.",
+    "keywords": [
+      "exports",
+      "investment",
+      "construction",
+      "semiconductors",
+      "jobs"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld",
+      "Ines Cordovane",
+      "Winston Aldergate"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-12T09:41:27.894Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "industry": "Technology"
+    }
+  },
+  {
+    "id": "NR-1079",
+    "type": "Weather",
+    "title": "Storm brings flooding to London",
+    "abstract": "Heavy rain flooded streets and closed schools in London. Emergency chief Rafael Montequina asked residents to avoid travel overnight.",
+    "keywords": [
+      "storm",
+      "drainage",
+      "schools",
+      "traffic"
+    ],
+    "priority": "medium",
+    "people": [
+      "Rafael Montequina",
+      "Yuki Harunobe",
+      "Noor Hashemira"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-12T08:38:14.545Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "hazard": "Flood",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1078",
+    "type": "Arts",
+    "title": "Lost painting goes on show in Mumbai",
+    "abstract": "A painting missing for eighty years has gone on display in Mumbai. Curator Yuki Harunobe traced it through a set of old auction records.",
+    "keywords": [
+      "collectors",
+      "museum",
+      "auction",
+      "heritage",
+      "curator"
+    ],
+    "priority": "medium",
+    "people": [
+      "Yuki Harunobe",
+      "Anton Dvorsakov",
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-12T02:45:24.163Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "artForm": "Visual art"
+    }
+  },
+  {
+    "id": "NR-1077",
+    "type": "Health",
+    "title": "Chicago hospital opens early diagnosis center",
+    "abstract": "A hospital in Chicago has opened a center to speed up cancer diagnosis. Callum Strathbrook said most patients would have results within a week.",
+    "keywords": [
+      "diagnosis",
+      "nurses",
+      "funding",
+      "cancer",
+      "research"
+    ],
+    "priority": "low",
+    "people": [
+      "Callum Strathbrook",
+      "Greta Lindqvarn",
+      "Noor Hashemira"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-11T07:23:58.362Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "healthTopic": "Cancer care"
+    }
+  },
+  {
+    "id": "NR-1076",
+    "type": "Politics",
+    "title": "Transit funding inquiry opens in New York",
+    "abstract": "A public inquiry will examine how money for rail upgrades was spent. Omar Belhadine is expected to give evidence in New York next week.",
+    "keywords": [
+      "taxes",
+      "budget",
+      "transit",
+      "inquiry",
+      "contracts"
+    ],
+    "priority": "medium",
+    "people": [
+      "Omar Belhadine",
+      "Sinead Corrowan"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-11T06:34:03.683Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "policyArea": "Transport",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1075",
+    "type": "Science",
+    "title": "Ancient settlement found under Paris car park",
+    "abstract": "Archaeologists in Paris have uncovered homes from a settlement two thousand years old. Callum Strathbrook said the pottery points to long-distance trade.",
+    "keywords": [
+      "museum",
+      "trade",
+      "settlement",
+      "pottery",
+      "archaeology"
+    ],
+    "priority": "high",
+    "people": [
+      "Callum Strathbrook",
+      "Yuki Harunobe",
+      "Omar Belhadine"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-11T03:48:38.483Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "field": "Archaeology"
+    }
+  },
+  {
+    "id": "NR-1074",
+    "type": "Weather",
+    "title": "Snow closes New York airport",
+    "abstract": "Flights from New York were canceled after a night of heavy snow. Airport manager Mara Ellingsworth expected runways to reopen by evening.",
+    "keywords": [
+      "airlines",
+      "ice",
+      "snow",
+      "travelers",
+      "traffic"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Tobias Renkfeld",
+      "Rafael Montequina"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-11T01:10:59.429Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "hazard": "Snow",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1073",
+    "type": "Weather",
+    "title": "Wildfire spreads through remote forest",
+    "abstract": "A wildfire has burned through forest far from the nearest town. Desmond Achterby, who is leading the crews, said wind was the main concern.",
+    "keywords": [
+      "forest",
+      "wind",
+      "wildfire",
+      "drought"
+    ],
+    "priority": "low",
+    "people": [
+      "Desmond Achterby",
+      "Amara Nwosuke"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-10T19:53:11.407Z",
+    "location": {
+      "name": null,
+      "lat": 44.44,
+      "lon": -70.52
+    },
+    "details": {
+      "hazard": "Wildfire",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1072",
+    "type": "Sports",
+    "title": "Star player signs with Paris club",
+    "abstract": "Noor Hashemira has signed a three-year contract with a club in Paris. The transfer ends a summer of speculation about the forward's future.",
+    "keywords": [
+      "club",
+      "salary",
+      "transfer",
+      "coach"
+    ],
+    "priority": "low",
+    "people": [
+      "Noor Hashemira",
+      "Sinead Corrowan",
+      "Beatriz Solvanne"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-11-10T16:51:12.188Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1071",
+    "type": "Business",
+    "title": "Startup from Tokyo raises money for battery recycling",
+    "abstract": "A young company in Tokyo has raised funds to recycle batteries from electric cars. Founder Winston Aldergate expects the first plant to open next year.",
+    "keywords": [
+      "batteries",
+      "recycling",
+      "climate",
+      "energy"
+    ],
+    "priority": "medium",
+    "people": [
+      "Winston Aldergate",
+      "Beatriz Solvanne",
+      "Leonie Vasserman"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-10T14:27:56.875Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "industry": "Energy"
+    }
+  },
+  {
+    "id": "NR-1070",
+    "type": "Sports",
+    "title": "Cape Town bids to host summer games",
+    "abstract": "Officials in Cape Town presented plans for new venues and an athletes' village. Priya Valmonde, who chairs the bid, said existing stadiums would cut the cost.",
+    "keywords": [
+      "olympics",
+      "stadium",
+      "venues",
+      "tourism",
+      "sponsors"
+    ],
+    "priority": "medium",
+    "people": [
+      "Priya Valmonde"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-10T05:17:12.637Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "sport": "Olympics"
+    }
+  },
+  {
+    "id": "NR-1069",
+    "type": "Science",
+    "title": "Moderate earthquake recorded",
+    "abstract": "Sensors picked up a moderate earthquake away from populated areas. Seismologist Greta Lindqvarn said no damage had been reported.",
+    "keywords": [
+      "sensors",
+      "data",
+      "earthquake",
+      "rescue"
+    ],
+    "priority": "low",
+    "people": [
+      "Greta Lindqvarn",
+      "Leonie Vasserman",
+      "Ines Cordovane"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-09T17:36:30.406Z",
+    "location": {
+      "name": null,
+      "lat": 52.04,
+      "lon": 3.24
+    },
+    "details": {
+      "field": "Geology"
+    }
+  },
+  {
+    "id": "NR-1068",
+    "type": "Business",
+    "title": "Shares slide after Nairobi bank warns on profit",
+    "abstract": "Shares in a Nairobi bank fell sharply after it warned that profit would miss forecasts. Kwame Osterfield, its finance chief, blamed rising loan losses.",
+    "keywords": [
+      "bank",
+      "profit",
+      "inflation",
+      "regulators"
+    ],
+    "priority": "low",
+    "people": [
+      "Kwame Osterfield",
+      "Ines Cordovane",
+      "Noor Hashemira"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-09T14:15:17.019Z",
+    "location": {
+      "name": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82
+    },
+    "details": {
+      "industry": "Finance"
+    }
+  },
+  {
+    "id": "NR-1067",
+    "type": "Arts",
+    "title": "Cape Town film festival opens with a debut",
+    "abstract": "The Cape Town film festival opened with a first feature by Mara Ellingsworth. The drama follows three sisters who inherit a failing cinema.",
+    "keywords": [
+      "premiere",
+      "director",
+      "actors",
+      "festival"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Yuki Harunobe",
+      "Desmond Achterby"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-09T10:36:10.485Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "artForm": "Film"
+    }
+  },
+  {
+    "id": "NR-1066",
+    "type": "Politics",
+    "title": "Voters in Boston head to the polls",
+    "abstract": "Polling stations opened early in Boston for a closely watched election. Campaigners for Desmond Achterby said turnout would decide the result.",
+    "keywords": [
+      "coalition",
+      "campaign",
+      "candidates",
+      "polls",
+      "turnout"
+    ],
+    "priority": "high",
+    "people": [
+      "Desmond Achterby"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-11-09T04:24:26.651Z",
+    "location": {
+      "name": "Boston",
+      "lat": 42.36,
+      "lon": -71.06
+    },
+    "details": {
+      "policyArea": "Elections",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1065",
+    "type": "Sports",
+    "title": "Tennis open begins in Cape Town under new rules",
+    "abstract": "Matches at the Cape Town open will use a shorter tie-break this year. Beatriz Solvanne said the change would help players recover between rounds.",
+    "keywords": [
+      "injuries",
+      "tennis",
+      "umpires",
+      "rules"
+    ],
+    "priority": "low",
+    "people": [
+      "Beatriz Solvanne",
+      "Rafael Montequina",
+      "Ines Cordovane"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-09T03:09:25.718Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "sport": "Tennis"
+    }
+  },
+  {
+    "id": "NR-1064",
+    "type": "Business",
+    "title": "Startup from Berlin raises money for battery recycling",
+    "abstract": "A young company in Berlin has raised funds to recycle batteries from electric cars. Founder Kwame Osterfield expects the first plant to open next year.",
+    "keywords": [
+      "recycling",
+      "startup",
+      "energy",
+      "batteries"
+    ],
+    "priority": "high",
+    "people": [
+      "Kwame Osterfield",
+      "Lucian Thornquist"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-08T20:29:07.816Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "industry": "Energy"
+    }
+  },
+  {
+    "id": "NR-1063",
+    "type": "Arts",
+    "title": "Novel set in Toronto wins book prize",
+    "abstract": "Leonie Vasserman has won a major prize for a novel set in the back streets of Toronto. Judges praised its humor and its sense of place.",
+    "keywords": [
+      "translation",
+      "readers",
+      "literature",
+      "awards"
+    ],
+    "priority": "low",
+    "people": [
+      "Leonie Vasserman"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-08T14:04:51.962Z",
+    "location": {
+      "name": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38
+    },
+    "details": {
+      "artForm": "Literature"
+    }
+  },
+  {
+    "id": "NR-1062",
+    "type": "Business",
+    "title": "Tourism rebounds in Chicago",
+    "abstract": "Hotels in Chicago report their busiest season in five years. Ines Cordovane of the visitors' bureau said long-haul travelers had returned.",
+    "keywords": [
+      "investment",
+      "visitors",
+      "tourism",
+      "hotels",
+      "restaurants"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-07T22:33:02.049Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "industry": "Tourism"
+    }
+  },
+  {
+    "id": "NR-1061",
+    "type": "Arts",
+    "title": "Theater reopens in Nairobi after restoration",
+    "abstract": "A century-old theater in Nairobi has reopened after a long restoration. Leonie Vasserman will direct the first production, a new comedy.",
+    "keywords": [
+      "restoration",
+      "theater",
+      "donors",
+      "audience",
+      "architecture"
+    ],
+    "priority": "low",
+    "people": [
+      "Leonie Vasserman",
+      "Lucian Thornquist",
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-06T17:13:32.394Z",
+    "location": {
+      "name": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82
+    },
+    "details": {
+      "artForm": "Theater"
+    }
+  },
+  {
+    "id": "NR-1060",
+    "type": "Business",
+    "title": "Tourism rebounds in London",
+    "abstract": "Hotels in London report their busiest season in five years. Callum Strathbrook of the visitors' bureau said long-haul travelers had returned.",
+    "keywords": [
+      "inflation",
+      "visitors",
+      "restaurants",
+      "airlines"
+    ],
+    "priority": "medium",
+    "people": [
+      "Callum Strathbrook",
+      "Desmond Achterby",
+      "Omar Belhadine"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-11-05T04:15:19.558Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "industry": "Tourism"
+    }
+  },
+  {
+    "id": "NR-1059",
+    "type": "Sports",
+    "title": "Solo sailor passes halfway point",
+    "abstract": "Tobias Renkfeld has passed the halfway point of a solo voyage. The sailor reported a broken rudder but plans to continue.",
+    "keywords": [
+      "safety",
+      "ocean",
+      "ships",
+      "sponsors",
+      "sailing"
+    ],
+    "priority": "medium",
+    "people": [
+      "Tobias Renkfeld",
+      "Mara Ellingsworth"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-04T08:26:59.865Z",
+    "location": {
+      "name": null,
+      "lat": 36.02,
+      "lon": 137.96
+    },
+    "details": {
+      "sport": "Sailing"
+    }
+  },
+  {
+    "id": "NR-1058",
+    "type": "Weather",
+    "title": "Snow closes Brussels airport",
+    "abstract": "Flights from Brussels were canceled after a night of heavy snow. Airport manager Mara Ellingsworth expected runways to reopen by evening.",
+    "keywords": [
+      "winter",
+      "snow",
+      "ice",
+      "flights",
+      "airport"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Yuki Harunobe"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-04T05:24:50.980Z",
+    "location": {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35
+    },
+    "details": {
+      "hazard": "Snow",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1057",
+    "type": "Sports",
+    "title": "Solo sailor passes halfway point",
+    "abstract": "Desmond Achterby has passed the halfway point of a solo voyage. The sailor reported a broken rudder but plans to continue.",
+    "keywords": [
+      "safety",
+      "sponsors",
+      "sailing",
+      "ships"
+    ],
+    "priority": "low",
+    "people": [
+      "Desmond Achterby"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-11-02T16:16:40.645Z",
+    "location": {
+      "name": null,
+      "lat": -36.19,
+      "lon": 20.76
+    },
+    "details": {
+      "sport": "Sailing"
+    }
+  },
+  {
+    "id": "NR-1056",
+    "type": "Arts",
+    "title": "Theater reopens in São Paulo after restoration",
+    "abstract": "A century-old theater in São Paulo has reopened after a long restoration. Kwame Osterfield will direct the first production, a new comedy.",
+    "keywords": [
+      "heritage",
+      "architecture",
+      "theater",
+      "director"
+    ],
+    "priority": "medium",
+    "people": [
+      "Kwame Osterfield",
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-02T06:45:12.551Z",
+    "location": {
+      "name": "São Paulo",
+      "lat": -23.55,
+      "lon": -46.63
+    },
+    "details": {
+      "artForm": "Theater"
+    }
+  },
+  {
+    "id": "NR-1055",
+    "type": "Sports",
+    "title": "Star player signs with London club",
+    "abstract": "Beatriz Solvanne has signed a three-year contract with a club in London. The transfer ends a summer of speculation about the forward's future.",
+    "keywords": [
+      "supporters",
+      "transfer",
+      "agent",
+      "coach",
+      "salary"
+    ],
+    "priority": "medium",
+    "people": [
+      "Beatriz Solvanne",
+      "Kwame Osterfield",
+      "Amara Nwosuke"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-02T02:52:14.960Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1054",
+    "type": "Weather",
+    "title": "Snow closes Paris airport",
+    "abstract": "Flights from Paris were canceled after a night of heavy snow. Airport manager Greta Lindqvarn expected runways to reopen by evening.",
+    "keywords": [
+      "snow",
+      "traffic",
+      "winter",
+      "travelers",
+      "airlines"
+    ],
+    "priority": "low",
+    "people": [
+      "Greta Lindqvarn",
+      "Ines Cordovane",
+      "Kwame Osterfield"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-11-02T00:06:20.418Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "hazard": "Snow",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1053",
+    "type": "Science",
+    "title": "Telescope team in Seoul spots distant planet",
+    "abstract": "Astronomers in Seoul have found a rocky planet orbiting a dim star. Hana Kirishawa, who led the study, said its size was close to Earth's.",
+    "keywords": [
+      "research",
+      "astronomy",
+      "star",
+      "planet"
+    ],
+    "priority": "medium",
+    "people": [
+      "Hana Kirishawa",
+      "Lucian Thornquist",
+      "Omar Belhadine"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-11-01T17:45:43.883Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "field": "Astronomy"
+    }
+  },
+  {
+    "id": "NR-1052",
+    "type": "Science",
+    "title": "Ancient settlement found under Cape Town car park",
+    "abstract": "Archaeologists in Cape Town have uncovered homes from a settlement two thousand years old. Rafael Montequina said the pottery points to long-distance trade.",
+    "keywords": [
+      "excavation",
+      "settlement",
+      "research",
+      "heritage",
+      "museum"
+    ],
+    "priority": "high",
+    "people": [
+      "Rafael Montequina",
+      "Ines Cordovane"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-31T06:47:32.311Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "field": "Archaeology"
+    }
+  },
+  {
+    "id": "NR-1051",
+    "type": "Weather",
+    "title": "Storm brings flooding to Edinburgh",
+    "abstract": "Heavy rain flooded streets and closed schools in Edinburgh. Emergency chief Mara Ellingsworth asked residents to avoid travel overnight.",
+    "keywords": [
+      "rain",
+      "storm",
+      "traffic",
+      "rescue",
+      "insurance"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Noor Hashemira"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-30T21:55:16.389Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "hazard": "Flood",
+      "alertLevel": "Advisory"
+    }
+  },
+  {
+    "id": "NR-1050",
+    "type": "Politics",
+    "title": "Paris council approves housing budget",
+    "abstract": "Councillors in Paris passed a budget that puts new money into affordable housing. Winston Aldergate, who led the negotiations, called the vote a turning point after months of delay.",
+    "keywords": [
+      "budget",
+      "vote",
+      "developers",
+      "housing"
+    ],
+    "priority": "low",
+    "people": [
+      "Winston Aldergate",
+      "Mara Ellingsworth",
+      "Ines Cordovane"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-30T16:40:42.629Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "policyArea": "Housing",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1049",
+    "type": "Weather",
+    "title": "Snow closes Manchester airport",
+    "abstract": "Flights from Manchester were canceled after a night of heavy snow. Airport manager Hana Kirishawa expected runways to reopen by evening.",
+    "keywords": [
+      "flights",
+      "snow",
+      "traffic",
+      "ice",
+      "airlines"
+    ],
+    "priority": "high",
+    "people": [
+      "Hana Kirishawa",
+      "Ines Cordovane",
+      "Sinead Corrowan"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-29T21:01:43.258Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "hazard": "Snow",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1048",
+    "type": "Business",
+    "title": "Chip maker plans factory near Edinburgh",
+    "abstract": "A chip maker will build a factory outside Edinburgh, creating about two thousand jobs. Chief executive Lucian Thornquist said construction would start in spring.",
+    "keywords": [
+      "investment",
+      "jobs",
+      "exports",
+      "factory",
+      "energy"
+    ],
+    "priority": "low",
+    "people": [
+      "Lucian Thornquist",
+      "Anton Dvorsakov"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-28T21:05:56.553Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "industry": "Technology"
+    }
+  },
+  {
+    "id": "NR-1047",
+    "type": "Health",
+    "title": "Nurses in Mumbai vote on new contract",
+    "abstract": "Nurses in Mumbai will vote on a contract that limits night shifts. Callum Strathbrook, who speaks for the union, said safe staffing was the main issue.",
+    "keywords": [
+      "nurses",
+      "staffing",
+      "wages",
+      "contract",
+      "union"
+    ],
+    "priority": "medium",
+    "people": [
+      "Callum Strathbrook"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-28T04:46:50.564Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "healthTopic": "Workforce"
+    }
+  },
+  {
+    "id": "NR-1046",
+    "type": "Business",
+    "title": "Tourism rebounds in Manchester",
+    "abstract": "Hotels in Manchester report their busiest season in five years. Rafael Montequina of the visitors' bureau said long-haul travelers had returned.",
+    "keywords": [
+      "jobs",
+      "tourism",
+      "restaurants",
+      "hotels",
+      "investment"
+    ],
+    "priority": "medium",
+    "people": [
+      "Rafael Montequina"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-27T09:36:33.374Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "industry": "Tourism"
+    }
+  },
+  {
+    "id": "NR-1045",
+    "type": "Weather",
+    "title": "Heat wave strains power supply in Mumbai",
+    "abstract": "Demand for cooling pushed the Mumbai power grid close to its limit. Mara Ellingsworth said the city would open public cooling centers.",
+    "keywords": [
+      "hospital",
+      "water",
+      "heatwave",
+      "temperature",
+      "electricity"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Noor Hashemira"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-26T19:11:23.382Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "hazard": "Heat wave",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1044",
+    "type": "Weather",
+    "title": "Storm brings flooding to New York",
+    "abstract": "Heavy rain flooded streets and closed schools in New York. Emergency chief Rafael Montequina asked residents to avoid travel overnight.",
+    "keywords": [
+      "storm",
+      "rescue",
+      "insurance",
+      "flood",
+      "rain"
+    ],
+    "priority": "medium",
+    "people": [
+      "Rafael Montequina",
+      "Priya Valmonde",
+      "Desmond Achterby"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-26T14:24:05.835Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "hazard": "Flood",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1043",
+    "type": "Science",
+    "title": "Research ship maps unknown seabed ridge",
+    "abstract": "A survey ship has mapped a ridge that was missing from existing charts. Greta Lindqvarn said the data would improve tsunami models.",
+    "keywords": [
+      "research",
+      "earthquake",
+      "data",
+      "seabed"
+    ],
+    "priority": "medium",
+    "people": [
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-26T08:46:07.780Z",
+    "location": {
+      "name": null,
+      "lat": 40.61,
+      "lon": -3.83
+    },
+    "details": {
+      "field": "Oceanography"
+    }
+  },
+  {
+    "id": "NR-1042",
+    "type": "Science",
+    "title": "Ancient settlement found under London car park",
+    "abstract": "Archaeologists in London have uncovered homes from a settlement two thousand years old. Mara Ellingsworth said the pottery points to long-distance trade.",
+    "keywords": [
+      "research",
+      "heritage",
+      "trade",
+      "archaeology"
+    ],
+    "priority": "high",
+    "people": [
+      "Mara Ellingsworth",
+      "Kwame Osterfield",
+      "Winston Aldergate"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-25T22:07:05.304Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "field": "Archaeology"
+    }
+  },
+  {
+    "id": "NR-1041",
+    "type": "Business",
+    "title": "Startup from New York raises money for battery recycling",
+    "abstract": "A young company in New York has raised funds to recycle batteries from electric cars. Founder Lucian Thornquist expects the first plant to open next year.",
+    "keywords": [
+      "cars",
+      "investment",
+      "recycling",
+      "energy"
+    ],
+    "priority": "low",
+    "people": [
+      "Lucian Thornquist",
+      "Kwame Osterfield",
+      "Rafael Montequina"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-25T15:05:40.540Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "industry": "Energy"
+    }
+  },
+  {
+    "id": "NR-1040",
+    "type": "Arts",
+    "title": "Novel set in Los Angeles wins book prize",
+    "abstract": "Winston Aldergate has won a major prize for a novel set in the back streets of Los Angeles. Judges praised its humor and its sense of place.",
+    "keywords": [
+      "prize",
+      "awards",
+      "translation",
+      "literature"
+    ],
+    "priority": "medium",
+    "people": [
+      "Winston Aldergate"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-25T14:10:54.961Z",
+    "location": {
+      "name": "Los Angeles",
+      "lat": 34.05,
+      "lon": -118.24
+    },
+    "details": {
+      "artForm": "Literature"
+    }
+  },
+  {
+    "id": "NR-1039",
+    "type": "Sports",
+    "title": "Seoul bids to host summer games",
+    "abstract": "Officials in Seoul presented plans for new venues and an athletes' village. Mara Ellingsworth, who chairs the bid, said existing stadiums would cut the cost.",
+    "keywords": [
+      "venues",
+      "olympics",
+      "sponsors",
+      "budget"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Lucian Thornquist",
+      "Priya Valmonde"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-24T13:10:34.482Z",
+    "location": {
+      "name": "Seoul",
+      "lat": 37.57,
+      "lon": 126.98
+    },
+    "details": {
+      "sport": "Olympics"
+    }
+  },
+  {
+    "id": "NR-1038",
+    "type": "Business",
+    "title": "Shares slide after Tokyo bank warns on profit",
+    "abstract": "Shares in a Tokyo bank fell sharply after it warned that profit would miss forecasts. Omar Belhadine, its finance chief, blamed rising loan losses.",
+    "keywords": [
+      "bank",
+      "markets",
+      "loans",
+      "shares",
+      "profit"
+    ],
+    "priority": "low",
+    "people": [
+      "Omar Belhadine",
+      "Leonie Vasserman",
+      "Sinead Corrowan"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-22T16:06:08.863Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "industry": "Finance"
+    }
+  },
+  {
+    "id": "NR-1037",
+    "type": "Business",
+    "title": "Chip maker plans factory near New York",
+    "abstract": "A chip maker will build a factory outside New York, creating about two thousand jobs. Chief executive Beatriz Solvanne said construction would start in spring.",
+    "keywords": [
+      "exports",
+      "jobs",
+      "energy",
+      "factory",
+      "semiconductors"
+    ],
+    "priority": "medium",
+    "people": [
+      "Beatriz Solvanne",
+      "Tobias Renkfeld",
+      "Callum Strathbrook"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-21T10:39:09.211Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "industry": "Technology"
+    }
+  },
+  {
+    "id": "NR-1036",
+    "type": "Science",
+    "title": "Research ship maps unknown seabed ridge",
+    "abstract": "A survey ship has mapped a ridge that was missing from existing charts. Beatriz Solvanne said the data would improve tsunami models.",
+    "keywords": [
+      "species",
+      "seabed",
+      "satellite",
+      "ships"
+    ],
+    "priority": "low",
+    "people": [
+      "Beatriz Solvanne",
+      "Anton Dvorsakov"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-21T00:11:43.085Z",
+    "location": {
+      "name": null,
+      "lat": -24.8,
+      "lon": -47.71
+    },
+    "details": {
+      "field": "Oceanography"
+    }
+  },
+  {
+    "id": "NR-1035",
+    "type": "Business",
+    "title": "Rail strike disrupts Berlin commuters",
+    "abstract": "Train services around Berlin were cut to a third as staff walked out over pay. Union leader Priya Valmonde said further strikes were planned.",
+    "keywords": [
+      "transit",
+      "wages",
+      "commuters",
+      "union"
+    ],
+    "priority": "high",
+    "people": [
+      "Priya Valmonde",
+      "Callum Strathbrook",
+      "Beatriz Solvanne"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-20T14:59:15.541Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "industry": "Transport"
+    }
+  },
+  {
+    "id": "NR-1034",
+    "type": "Arts",
+    "title": "Theater reopens in London after restoration",
+    "abstract": "A century-old theater in London has reopened after a long restoration. Mara Ellingsworth will direct the first production, a new comedy.",
+    "keywords": [
+      "director",
+      "actors",
+      "theater",
+      "audience",
+      "donors"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-20T13:49:37.867Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "artForm": "Theater"
+    }
+  },
+  {
+    "id": "NR-1033",
+    "type": "Arts",
+    "title": "Orchestra in Brussels names new conductor",
+    "abstract": "Anton Dvorsakov will lead the Brussels orchestra from next season. The conductor plans free concerts in schools across the city.",
+    "keywords": [
+      "concert",
+      "conductor",
+      "orchestra",
+      "music",
+      "schools"
+    ],
+    "priority": "low",
+    "people": [
+      "Anton Dvorsakov",
+      "Hana Kirishawa"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-20T13:20:11.025Z",
+    "location": {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35
+    },
+    "details": {
+      "artForm": "Music"
+    }
+  },
+  {
+    "id": "NR-1032",
+    "type": "Arts",
+    "title": "Edinburgh film festival opens with a debut",
+    "abstract": "The Edinburgh film festival opened with a first feature by Yuki Harunobe. The drama follows three sisters who inherit a failing cinema.",
+    "keywords": [
+      "audience",
+      "awards",
+      "premiere",
+      "actors",
+      "cinema"
+    ],
+    "priority": "medium",
+    "people": [
+      "Yuki Harunobe",
+      "Sinead Corrowan",
+      "Tobias Renkfeld"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-19T21:22:45.336Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "artForm": "Film"
+    }
+  },
+  {
+    "id": "NR-1031",
+    "type": "Politics",
+    "title": "Voters in Paris head to the polls",
+    "abstract": "Polling stations opened early in Paris for a closely watched election. Campaigners for Desmond Achterby said turnout would decide the result.",
+    "keywords": [
+      "candidates",
+      "turnout",
+      "polls",
+      "coalition",
+      "election"
+    ],
+    "priority": "medium",
+    "people": [
+      "Desmond Achterby",
+      "Leonie Vasserman",
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-19T06:26:24.447Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "policyArea": "Elections",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1030",
+    "type": "Politics",
+    "title": "Voters in Nairobi head to the polls",
+    "abstract": "Polling stations opened early in Nairobi for a closely watched election. Campaigners for Greta Lindqvarn said turnout would decide the result.",
+    "keywords": [
+      "coalition",
+      "polls",
+      "vote",
+      "campaign"
+    ],
+    "priority": "low",
+    "people": [
+      "Greta Lindqvarn"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-17T09:55:23.487Z",
+    "location": {
+      "name": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82
+    },
+    "details": {
+      "policyArea": "Elections",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1029",
+    "type": "Sports",
+    "title": "Marathon record falls in Paris",
+    "abstract": "Amara Nwosuke broke the course record at the Paris marathon in cool, still weather. Organizers said it was the largest field in the race's history.",
+    "keywords": [
+      "sponsors",
+      "training",
+      "runners",
+      "medal",
+      "marathon"
+    ],
+    "priority": "low",
+    "people": [
+      "Amara Nwosuke",
+      "Desmond Achterby"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-17T07:25:31.059Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "sport": "Athletics"
+    }
+  },
+  {
+    "id": "NR-1028",
+    "type": "Health",
+    "title": "Flu cases climb in London",
+    "abstract": "Doctors in London are treating twice as many flu cases as last winter. Health officer Ines Cordovane urged older residents to get a vaccine.",
+    "keywords": [
+      "winter",
+      "vaccine",
+      "hospital",
+      "patients"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane",
+      "Priya Valmonde"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-16T10:42:42.609Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "healthTopic": "Infectious disease"
+    }
+  },
+  {
+    "id": "NR-1027",
+    "type": "Politics",
+    "title": "Trade talks resume in Berlin",
+    "abstract": "Negotiators returned to Berlin to restart talks on tariffs. Mara Ellingsworth said a deal on farm goods was within reach.",
+    "keywords": [
+      "trade",
+      "sanctions",
+      "exports",
+      "treaty"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth",
+      "Amara Nwosuke",
+      "Tobias Renkfeld"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-16T00:01:06.398Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "policyArea": "Trade",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1026",
+    "type": "Politics",
+    "title": "Tokyo council approves housing budget",
+    "abstract": "Councillors in Tokyo passed a budget that puts new money into affordable housing. Mara Ellingsworth, who led the negotiations, called the vote a turning point after months of delay.",
+    "keywords": [
+      "taxes",
+      "tenants",
+      "budget",
+      "deficit"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-15T08:30:53.237Z",
+    "location": {
+      "name": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+    },
+    "details": {
+      "policyArea": "Housing",
+      "governmentLevel": "National"
+    }
+  },
+  {
+    "id": "NR-1025",
+    "type": "Science",
+    "title": "Ancient settlement found under Chicago car park",
+    "abstract": "Archaeologists in Chicago have uncovered homes from a settlement two thousand years old. Ines Cordovane said the pottery points to long-distance trade.",
+    "keywords": [
+      "excavation",
+      "research",
+      "settlement",
+      "trade"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-15T06:15:20.158Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "field": "Archaeology"
+    }
+  },
+  {
+    "id": "NR-1024",
+    "type": "Health",
+    "title": "Flu cases climb in Brussels",
+    "abstract": "Doctors in Brussels are treating twice as many flu cases as last winter. Health officer Mara Ellingsworth urged older residents to get a vaccine.",
+    "keywords": [
+      "hospital",
+      "patients",
+      "nurses",
+      "outbreak",
+      "vaccine"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-14T15:31:37.368Z",
+    "location": {
+      "name": "Brussels",
+      "lat": 50.85,
+      "lon": 4.35
+    },
+    "details": {
+      "healthTopic": "Infectious disease"
+    }
+  },
+  {
+    "id": "NR-1023",
+    "type": "Health",
+    "title": "Clean air zone cuts asthma visits in Washington",
+    "abstract": "Hospital visits for asthma have dropped since Washington limited older cars. Ines Cordovane said children had benefited the most.",
+    "keywords": [
+      "hospital",
+      "research",
+      "pollution",
+      "asthma",
+      "traffic"
+    ],
+    "priority": "high",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-14T00:40:37.835Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "healthTopic": "Air quality"
+    }
+  },
+  {
+    "id": "NR-1022",
+    "type": "Business",
+    "title": "Startup from Manchester raises money for battery recycling",
+    "abstract": "A young company in Manchester has raised funds to recycle batteries from electric cars. Founder Tobias Renkfeld expects the first plant to open next year.",
+    "keywords": [
+      "factory",
+      "startup",
+      "batteries",
+      "climate"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld",
+      "Noor Hashemira",
+      "Winston Aldergate"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-13T16:29:40.914Z",
+    "location": {
+      "name": "Manchester",
+      "lat": 53.48,
+      "lon": -2.24
+    },
+    "details": {
+      "industry": "Energy"
+    }
+  },
+  {
+    "id": "NR-1021",
+    "type": "Arts",
+    "title": "Novel set in Paris wins book prize",
+    "abstract": "Mara Ellingsworth has won a major prize for a novel set in the back streets of Paris. Judges praised its humor and its sense of place.",
+    "keywords": [
+      "readers",
+      "judges",
+      "prize",
+      "literature"
+    ],
+    "priority": "medium",
+    "people": [
+      "Mara Ellingsworth",
+      "Desmond Achterby",
+      "Lucian Thornquist"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-13T16:15:42.487Z",
+    "location": {
+      "name": "Paris",
+      "lat": 48.86,
+      "lon": 2.35
+    },
+    "details": {
+      "artForm": "Literature"
+    }
+  },
+  {
+    "id": "NR-1020",
+    "type": "Sports",
+    "title": "Late goal sends London into the final",
+    "abstract": "A goal in stoppage time gave London a place in the final. Captain Anton Dvorsakov praised a defense that held firm for most of the second half.",
+    "keywords": [
+      "final",
+      "defense",
+      "football",
+      "goal"
+    ],
+    "priority": "low",
+    "people": [
+      "Anton Dvorsakov"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-10-13T04:54:49.086Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "sport": "Football"
+    }
+  },
+  {
+    "id": "NR-1019",
+    "type": "Health",
+    "title": "Nurses in London vote on new contract",
+    "abstract": "Nurses in London will vote on a contract that limits night shifts. Anton Dvorsakov, who speaks for the union, said safe staffing was the main issue.",
+    "keywords": [
+      "nurses",
+      "wages",
+      "hospital",
+      "vote"
+    ],
+    "priority": "medium",
+    "people": [
+      "Anton Dvorsakov",
+      "Callum Strathbrook"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-13T00:32:02.533Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "healthTopic": "Workforce"
+    }
+  },
+  {
+    "id": "NR-1018",
+    "type": "Science",
+    "title": "Research ship maps unknown seabed ridge",
+    "abstract": "A survey ship has mapped a ridge that was missing from existing charts. Mara Ellingsworth said the data would improve tsunami models.",
+    "keywords": [
+      "research",
+      "ships",
+      "ocean",
+      "seabed",
+      "earthquake"
+    ],
+    "priority": "low",
+    "people": [
+      "Mara Ellingsworth"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-10-11T08:57:09.061Z",
+    "location": {
+      "name": null,
+      "lat": 43.52,
+      "lon": -69.54
+    },
+    "details": {
+      "field": "Oceanography"
+    }
+  },
+  {
+    "id": "NR-1017",
+    "type": "Politics",
+    "title": "Transit funding inquiry opens in Cape Town",
+    "abstract": "A public inquiry will examine how money for rail upgrades was spent. Ines Cordovane is expected to give evidence in Cape Town next week.",
+    "keywords": [
+      "taxes",
+      "evidence",
+      "railway",
+      "inquiry",
+      "transit"
+    ],
+    "priority": "medium",
+    "people": [
+      "Ines Cordovane"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-10T14:08:04.218Z",
+    "location": {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42
+    },
+    "details": {
+      "policyArea": "Transport",
+      "governmentLevel": "Local"
+    }
+  },
+  {
+    "id": "NR-1016",
+    "type": "Science",
+    "title": "Berlin lab grows coral that resists heat",
+    "abstract": "Researchers in Berlin have bred coral that survives warmer water. Rafael Montequina said field trials would begin within a year.",
+    "keywords": [
+      "conservation",
+      "climate",
+      "laboratory",
+      "research"
+    ],
+    "priority": "high",
+    "people": [
+      "Rafael Montequina",
+      "Winston Aldergate",
+      "Tobias Renkfeld"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-10T10:36:45.744Z",
+    "location": {
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4
+    },
+    "details": {
+      "field": "Marine biology"
+    }
+  },
+  {
+    "id": "NR-1015",
+    "type": "Science",
+    "title": "Robot surgeon passes early trial in Chicago",
+    "abstract": "A robot completed simple operations without help in a trial in Chicago. Leonie Vasserman cautioned that wider use was still years away.",
+    "keywords": [
+      "research",
+      "patients",
+      "hospital",
+      "engineers",
+      "safety"
+    ],
+    "priority": "medium",
+    "people": [
+      "Leonie Vasserman",
+      "Amara Nwosuke"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-08T16:08:56.942Z",
+    "location": {
+      "name": "Chicago",
+      "lat": 41.88,
+      "lon": -87.63
+    },
+    "details": {
+      "field": "Robotics"
+    }
+  },
+  {
+    "id": "NR-1014",
+    "type": "Arts",
+    "title": "Orchestra in London names new conductor",
+    "abstract": "Priya Valmonde will lead the London orchestra from next season. The conductor plans free concerts in schools across the city.",
+    "keywords": [
+      "concert",
+      "festival",
+      "donors",
+      "music",
+      "orchestra"
+    ],
+    "priority": "low",
+    "people": [
+      "Priya Valmonde"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-07T14:53:59.674Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "artForm": "Music"
+    }
+  },
+  {
+    "id": "NR-1013",
+    "type": "Science",
+    "title": "Ancient settlement found under Nairobi car park",
+    "abstract": "Archaeologists in Nairobi have uncovered homes from a settlement two thousand years old. Priya Valmonde said the pottery points to long-distance trade.",
+    "keywords": [
+      "heritage",
+      "settlement",
+      "excavation",
+      "archaeology"
+    ],
+    "priority": "high",
+    "people": [
+      "Priya Valmonde",
+      "Callum Strathbrook"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-07T08:54:52.167Z",
+    "location": {
+      "name": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82
+    },
+    "details": {
+      "field": "Archaeology"
+    }
+  },
+  {
+    "id": "NR-1012",
+    "type": "Health",
+    "title": "Clean air zone cuts asthma visits in London",
+    "abstract": "Hospital visits for asthma have dropped since London limited older cars. Tobias Renkfeld said children had benefited the most.",
+    "keywords": [
+      "pollution",
+      "emissions",
+      "asthma",
+      "hospital",
+      "traffic"
+    ],
+    "priority": "low",
+    "people": [
+      "Tobias Renkfeld"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-06T16:30:42.355Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "healthTopic": "Air quality"
+    }
+  },
+  {
+    "id": "NR-1011",
+    "type": "Arts",
+    "title": "Orchestra in Washington names new conductor",
+    "abstract": "Priya Valmonde will lead the Washington orchestra from next season. The conductor plans free concerts in schools across the city.",
+    "keywords": [
+      "schools",
+      "music",
+      "conductor",
+      "orchestra"
+    ],
+    "priority": "low",
+    "people": [
+      "Priya Valmonde",
+      "Amara Nwosuke",
+      "Beatriz Solvanne"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-10-06T12:40:45.966Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "artForm": "Music"
+    }
+  },
+  {
+    "id": "NR-1010",
+    "type": "Science",
+    "title": "Telescope team in Washington spots distant planet",
+    "abstract": "Astronomers in Washington have found a rocky planet orbiting a dim star. Callum Strathbrook, who led the study, said its size was close to Earth's.",
+    "keywords": [
+      "telescope",
+      "star",
+      "astronomy",
+      "data"
+    ],
+    "priority": "high",
+    "people": [
+      "Callum Strathbrook"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-06T07:08:37.116Z",
+    "location": {
+      "name": "Washington",
+      "lat": 38.91,
+      "lon": -77.04
+    },
+    "details": {
+      "field": "Astronomy"
+    }
+  },
+  {
+    "id": "NR-1009",
+    "type": "Sports",
+    "title": "Marathon record falls in New York",
+    "abstract": "Amara Nwosuke broke the course record at the New York marathon in cool, still weather. Organizers said it was the largest field in the race's history.",
+    "keywords": [
+      "sponsors",
+      "weather",
+      "medal",
+      "race",
+      "training"
+    ],
+    "priority": "low",
+    "people": [
+      "Amara Nwosuke",
+      "Beatriz Solvanne"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-05T02:42:09.143Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "sport": "Athletics"
+    }
+  },
+  {
+    "id": "NR-1008",
+    "type": "Weather",
+    "title": "Snow closes London airport",
+    "abstract": "Flights from London were canceled after a night of heavy snow. Airport manager Priya Valmonde expected runways to reopen by evening.",
+    "keywords": [
+      "airport",
+      "travelers",
+      "traffic",
+      "snow",
+      "winter"
+    ],
+    "priority": "low",
+    "people": [
+      "Priya Valmonde",
+      "Leonie Vasserman",
+      "Rafael Montequina"
+    ],
+    "source": "Northgate News",
+    "publishedAt": "2026-10-04T15:58:45.656Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "hazard": "Snow",
+      "alertLevel": "Watch"
+    }
+  },
+  {
+    "id": "NR-1007",
+    "type": "Business",
+    "title": "Rail strike disrupts New York commuters",
+    "abstract": "Train services around New York were cut to a third as staff walked out over pay. Union leader Sinead Corrowan said further strikes were planned.",
+    "keywords": [
+      "strike",
+      "commuters",
+      "negotiators",
+      "union",
+      "railway"
+    ],
+    "priority": "low",
+    "people": [
+      "Sinead Corrowan",
+      "Noor Hashemira",
+      "Leonie Vasserman"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-04T13:28:03.725Z",
+    "location": {
+      "name": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    },
+    "details": {
+      "industry": "Transport"
+    }
+  },
+  {
+    "id": "NR-1006",
+    "type": "Sports",
+    "title": "London bids to host summer games",
+    "abstract": "Officials in London presented plans for new venues and an athletes' village. Sinead Corrowan, who chairs the bid, said existing stadiums would cut the cost.",
+    "keywords": [
+      "stadium",
+      "tourism",
+      "venues",
+      "bid"
+    ],
+    "priority": "low",
+    "people": [
+      "Sinead Corrowan",
+      "Yuki Harunobe"
+    ],
+    "source": "The Daily Lantern",
+    "publishedAt": "2026-10-04T13:28:03.365Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "sport": "Olympics"
+    }
+  },
+  {
+    "id": "NR-1005",
+    "type": "Sports",
+    "title": "Solo sailor passes halfway point",
+    "abstract": "Amara Nwosuke has passed the halfway point of a solo voyage. The sailor reported a broken rudder but plans to continue.",
+    "keywords": [
+      "race",
+      "record",
+      "sponsors",
+      "ocean"
+    ],
+    "priority": "medium",
+    "people": [
+      "Amara Nwosuke",
+      "Priya Valmonde",
+      "Rafael Montequina"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-10-04T13:28:02.994Z",
+    "location": {
+      "name": null,
+      "lat": -1.93,
+      "lon": 39.17
+    },
+    "details": {
+      "sport": "Sailing"
+    }
+  },
+  {
+    "id": "NR-1004",
+    "type": "Science",
+    "title": "Moderate earthquake recorded",
+    "abstract": "Sensors picked up a moderate earthquake away from populated areas. Seismologist Sinead Corrowan said no damage had been reported.",
+    "keywords": [
+      "tremors",
+      "safety",
+      "data",
+      "sensors"
+    ],
+    "priority": "low",
+    "people": [
+      "Sinead Corrowan"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-10-02T04:25:44.716Z",
+    "location": {
+      "name": null,
+      "lat": -22.47,
+      "lon": -49.1
+    },
+    "details": {
+      "field": "Geology"
+    }
+  },
+  {
+    "id": "NR-1003",
+    "type": "Weather",
+    "title": "Heat wave strains power supply in London",
+    "abstract": "Demand for cooling pushed the London power grid close to its limit. Yuki Harunobe said the city would open public cooling centers.",
+    "keywords": [
+      "hospital",
+      "water",
+      "energy",
+      "drought"
+    ],
+    "priority": "low",
+    "people": [
+      "Yuki Harunobe",
+      "Desmond Achterby",
+      "Greta Lindqvarn"
+    ],
+    "source": "Harbor Press",
+    "publishedAt": "2026-10-01T16:37:41.181Z",
+    "location": {
+      "name": "London",
+      "lat": 51.51,
+      "lon": -0.13
+    },
+    "details": {
+      "hazard": "Heat wave",
+      "alertLevel": "Warning"
+    }
+  },
+  {
+    "id": "NR-1002",
+    "type": "Politics",
+    "title": "Voters in Edinburgh head to the polls",
+    "abstract": "Polling stations opened early in Edinburgh for a closely watched election. Campaigners for Kwame Osterfield said turnout would decide the result.",
+    "keywords": [
+      "ballots",
+      "turnout",
+      "campaign",
+      "candidates"
+    ],
+    "priority": "medium",
+    "people": [
+      "Kwame Osterfield"
+    ],
+    "source": "Civic Ledger",
+    "publishedAt": "2026-09-30T21:38:02.163Z",
+    "location": {
+      "name": "Edinburgh",
+      "lat": 55.95,
+      "lon": -3.19
+    },
+    "details": {
+      "policyArea": "Elections",
+      "governmentLevel": "International"
+    }
+  },
+  {
+    "id": "NR-1001",
+    "type": "Sports",
+    "title": "Tennis open begins in Mumbai under new rules",
+    "abstract": "Matches at the Mumbai open will use a shorter tie-break this year. Hana Kirishawa said the change would help players recover between rounds.",
+    "keywords": [
+      "tournament",
+      "final",
+      "injuries",
+      "rules",
+      "tennis"
+    ],
+    "priority": "low",
+    "people": [
+      "Hana Kirishawa",
+      "Amara Nwosuke"
+    ],
+    "source": "Meridian Wire",
+    "publishedAt": "2026-09-30T01:23:09.349Z",
+    "location": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88
+    },
+    "details": {
+      "sport": "Tennis"
+    }
+  }
+]
