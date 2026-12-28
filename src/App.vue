@@ -60,6 +60,9 @@ const layouts = [
     <SkipLink target="main">Skip to main content</SkipLink>
     <p class="d-sr-only" role="status">{{ announcement }}</p>
     <v-app-bar flat border="b" density="comfortable" color="header">
+      <template #prepend>
+        <img class="app-icon ms-2 ms-md-4" src="/icon.svg" alt="" width="28" height="28" />
+      </template>
       <v-app-bar-title class="d-none d-lg-block">Facet Research</v-app-bar-title>
       <!-- These look like tabs but are links to pages, so the tab roles are removed. -->
       <nav class="layouts" aria-label="Layouts">
@@ -104,6 +107,10 @@ html {
   background: rgb(var(--v-theme-background));
 }
 
+.app-icon {
+  display: block;
+  flex: none;
+}
 .layouts {
   min-width: 0;
 }

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- A cut gem, for "facet". Pointing down, it also reads as a filter funnel. -->
+  <g stroke-width=".4" stroke-linejoin="round">
+    <path fill="#4A94E6" stroke="#4A94E6" d="M8 5 1 13h9z"/>
+    <path fill="#8CC2F8" stroke="#8CC2F8" d="M8 5h8l-6 8z"/>
+    <path fill="#5CA3EE" stroke="#5CA3EE" d="m16 5 6 8H10z"/>
+    <path fill="#79B5F5" stroke="#79B5F5" d="M16 5h8l-2 8z"/>
+    <path fill="#3B84D9" stroke="#3B84D9" d="m24 5 7 8h-9z"/>
+    <path fill="#3B84D9" stroke="#3B84D9" d="M1 13h9l6 16z"/>
+    <path fill="#6BADF2" stroke="#6BADF2" d="M10 13h12l-6 16z"/>
+    <path fill="#2B6FC4" stroke="#2B6FC4" d="M22 13h9L16 29z"/>
+  </g>
+</svg>
