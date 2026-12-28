@@ -35,6 +35,9 @@ export function pruneFilters(filters: Filters): Filters {
   )
 }
 
+/** The theme color for a report type. See plugins/vuetify.ts. */
+export const typeColor = (type: string) => `type-${type.toLowerCase()}`
+
 export const TYPE_ICONS: Record<string, string> = {
   Politics: 'mdi-bank-outline',
   Sports: 'mdi-soccer',

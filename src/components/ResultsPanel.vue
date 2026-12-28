@@ -2,12 +2,13 @@
 import { computed, ref, watch } from 'vue'
 import { useDisplay } from 'vuetify'
 import { SORT_OPTIONS } from '@/api/searchParams'
-import { PAGE_SIZES, usePreferencesStore } from '@/stores/preferences'
+import { usePreferencesStore } from '@/stores/preferences'
 import { useReportSearchStore } from '@/stores/reportSearch'
 import type { ResultsSource } from '@/stores/results'
 import ActiveFilters from './ActiveFilters.vue'
 import ReportCard from './ReportCard.vue'
 import ReportRow from './ReportRow.vue'
+import ResultsPager from './ResultsPager.vue'
 
 /** Result count, sort, applied filters, cards or list, and paging. The same in every layout. */
 const props = defineProps<{
@@ -20,7 +21,7 @@ const props = defineProps<{
 
 const store: ResultsSource = props.source ?? useReportSearchStore()
 const preferences = usePreferencesStore()
-const { xs } = useDisplay()
+const { mdAndUp } = useDisplay()
 
 /** "21-40 of 247 reports" */
 const summary = computed(() => {
@@ -39,11 +40,6 @@ watch(
   () => store.response,
   () => scroller.value?.scrollTo({ top: 0 }),
 )
-
-function goToPage(page: number) {
-  store.setPage(page)
-  window.scrollTo({ top: 0 })
-}
 </script>
 
 <template>
@@ -52,6 +48,7 @@ function goToPage(page: number) {
       <slot name="actions" />
       <p class="text-title-medium" role="status">{{ summary }}</p>
       <v-spacer />
+      <ResultsPager v-if="mdAndUp" :store="store" compact />
       <v-select
         class="sort"
         label="Sort by"
@@ -117,35 +114,14 @@ function goToPage(page: number) {
       </template>
     </div>
 
-    <!-- Stays when everything fits on one page, so a smaller size can be chosen again. -->
-    <div
-      v-if="!store.error && store.total > PAGE_SIZES[0]"
-      class="d-flex flex-wrap align-center justify-center ga-3 mt-3"
-    >
-      <v-pagination
-        v-if="store.pageCount > 1"
-        :length="store.pageCount"
-        :model-value="store.page"
-        :density="xs ? 'comfortable' : 'default'"
-        :total-visible="xs ? 3 : 5"
-        @update:model-value="goToPage"
-      />
-      <v-select
-        v-model="preferences.pageSize"
-        class="page-size"
-        label="Items per page"
-        :items="PAGE_SIZES"
-      />
-    </div>
+    <!-- On phones the whole page scrolls, so paging belongs where the results end. -->
+    <ResultsPager v-if="!mdAndUp" :store="store" class="mt-3" />
   </section>
 </template>
 
 <style scoped>
 .sort {
-  flex: 0 0 210px;
-}
-.page-size {
-  flex: 0 0 150px;
+  flex: 0 0 180px;
 }
 .progress {
   height: 3px;

@@ -17,7 +17,7 @@ const { mdAndUp } = useDisplay()
         v-if="store.facets.length"
         :facets="store.facets"
         :filters="store.filters"
-        :initially-open="4"
+        :initially-open="5"
         @change="store.setFilter"
       />
       <v-skeleton-loader v-else type="article, article, article" />

@@ -77,7 +77,7 @@ onBeforeUnmount(() => clearTimeout(timer))
 <template>
   <v-dialog v-model="open" class="tray" transition="slide-x-reverse-transition" scrollable>
     <v-card rounded="0" aria-label="Filters">
-      <v-toolbar color="surface" density="comfortable" title="Filters">
+      <v-toolbar color="header" density="comfortable" title="Filters">
         <v-btn icon="mdi-close" aria-label="Close without applying" @click="open = false" />
       </v-toolbar>
       <v-divider />
@@ -86,7 +86,7 @@ onBeforeUnmount(() => clearTimeout(timer))
           v-if="facets.length"
           :facets="facets"
           :filters="draft"
-          :initially-open="3"
+          :initially-open="4"
           @change="change"
         />
       </v-card-text>

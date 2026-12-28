@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
+import { parseDateRange } from '@/api/dates'
 import type { Facet, FacetOption } from '@/api/types'
+import CustomDates from './CustomDates.vue'
 import NearControl from './NearControl.vue'
 
 /** The input for one facet. The layouts use it and differ only in where it sits. */
@@ -34,6 +36,22 @@ function toggle(option: FacetOption) {
       : [...props.modelValue, option.value],
   )
 }
+
+// Facets where one value is chosen
+const CUSTOM = 'custom'
+const current = computed(() => props.modelValue[0] ?? '')
+const savedRange = computed(() => (parseDateRange(current.value) ? current.value : ''))
+/** Custom is picked but not saved yet, so the previous choice still applies. */
+const choosingDates = ref(false)
+watch(current, () => {
+  choosingDates.value = false
+})
+const picked = computed(() => (choosingDates.value || savedRange.value ? CUSTOM : current.value))
+
+function pick(value: unknown) {
+  choosingDates.value = value === CUSTOM && !savedRange.value
+  if (value !== CUSTOM) emit('update:modelValue', value ? [String(value)] : [])
+}
 </script>
 
 <template>
@@ -44,25 +62,29 @@ function toggle(option: FacetOption) {
     @update:model-value="emit('update:modelValue', $event)"
   />
 
-  <v-radio-group
-    v-else-if="facet.type === 'single'"
-    :model-value="modelValue[0] ?? ''"
-    :aria-label="facet.label"
-    @update:model-value="emit('update:modelValue', $event ? [String($event)] : [])"
-  >
-    <v-radio value="" label="Any time" />
-    <v-radio
-      v-for="option in options"
-      :key="option.value"
-      :value="option.value"
-      :disabled="isDisabled(option)"
-    >
-      <template #label>
-        <span class="option-label">{{ option.label }}</span>
-        <span class="option-count">{{ option.count }}</span>
-      </template>
-    </v-radio>
-  </v-radio-group>
+  <div v-else-if="facet.type === 'single'">
+    <v-radio-group :model-value="picked" :aria-label="facet.label" @update:model-value="pick">
+      <v-radio value="" label="Any time" />
+      <v-radio
+        v-for="option in options"
+        :key="option.value"
+        :value="option.value"
+        :disabled="isDisabled(option)"
+      >
+        <template #label>
+          <span class="option-label">{{ option.label }}</span>
+          <span class="option-count">{{ option.count }}</span>
+        </template>
+      </v-radio>
+      <v-radio v-if="facet.customDates" :value="CUSTOM" label="Custom" />
+    </v-radio-group>
+    <CustomDates
+      v-if="picked === CUSTOM"
+      :model-value="savedRange"
+      @save="emit('update:modelValue', [$event])"
+      @cancel="choosingDates = false"
+    />
+  </div>
 
   <div v-else role="group" :aria-label="facet.label">
     <v-text-field
@@ -88,6 +110,7 @@ function toggle(option: FacetOption) {
     <v-btn
       v-if="options.length > COLLAPSED_COUNT && !find"
       :aria-expanded="expanded"
+      class="show-all"
       variant="text"
       size="small"
       color="primary"
@@ -99,8 +122,27 @@ function toggle(option: FacetOption) {
 </template>
 
 <style scoped>
+/* Compact rows. Phones keep taller ones, which are easier to tap. */
+:deep(.v-selection-control) {
+  --v-selection-control-size: 24px;
+  min-height: 28px;
+}
+:deep(.v-selection-control__input > .v-icon) {
+  font-size: 20px;
+}
+:deep(.v-selection-control .v-label) {
+  font-size: 0.875rem;
+}
+@media (max-width: 839px) {
+  :deep(.v-selection-control) {
+    min-height: 36px;
+  }
+}
 :deep(.v-selection-control .v-label) {
   width: 100%;
+}
+.show-all {
+  font-size: 0.875rem;
 }
 .option-label {
   flex: 1;

@@ -73,7 +73,9 @@ const layouts = [
     </p>
     <div class="card-grid cards">
       <v-card v-for="layout in layouts" :key="layout.name" class="h-100 d-flex flex-column" border flat>
-        <v-card-item :prepend-icon="layout.icon" :title="layout.title" />
+        <v-card-item :title="layout.title">
+          <template #prepend><v-icon :icon="layout.icon" color="primary" /></template>
+        </v-card-item>
         <v-card-text class="flex-grow-1">
           <p class="mb-3">{{ layout.summary }}</p>
           <p class="mb-3"><strong>Fits:</strong> {{ layout.fits }}</p>

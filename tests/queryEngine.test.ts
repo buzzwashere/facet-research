@@ -102,6 +102,17 @@ describe('runQuery', () => {
     expect(run(rulesFromFilters(filters, fields)).items).toEqual(fromFilters.items)
   })
 
+  it.each(['2026-12-01..2026-12-15', '2026-12-01..', '..2026-12-15'])(
+    'keeps the custom dates %s',
+    (value) => {
+      const filters: Filters = { published: [value] }
+      const request = { q: '', filters, sort: 'newest', page: 1 } as const
+      const expected = runSearch(data, request, data.length).items
+      expect(expected.length).toBeGreaterThan(0)
+      expect(run(rulesFromFilters(filters, fields)).items).toEqual(expected)
+    },
+  )
+
   it('has examples that find something', () => {
     for (const { rules } of EXAMPLES) expect(run(rules).total).toBeGreaterThan(0)
   })

@@ -39,7 +39,7 @@ const layouts = [
 
 <template>
   <v-app>
-    <v-app-bar flat border="b" density="comfortable">
+    <v-app-bar flat border="b" density="comfortable" color="header">
       <v-app-bar-title class="d-none d-lg-block">Facet Research</v-app-bar-title>
       <v-tabs color="primary" aria-label="Layouts" show-arrows>
         <v-tab :to="{ name: 'home' }">Overview</v-tab>
@@ -62,7 +62,7 @@ const layouts = [
       </template>
     </v-app-bar>
     <v-main>
-      <v-container fluid class="page px-2">
+      <v-container fluid class="page px-3 px-md-5">
         <SearchField v-if="$route.meta.searchField" class="mb-4" />
         <router-view />
       </v-container>

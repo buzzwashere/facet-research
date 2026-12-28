@@ -8,7 +8,14 @@ const { mdAndUp } = useDisplay()
 
 <template>
   <!-- The key rebuilds the footer, because Vuetify cannot switch "app" on later. -->
-  <v-footer :key="String(mdAndUp)" :app="mdAndUp" height="28" border="t" class="footer text-body-small">
+  <v-footer
+    :key="String(mdAndUp)"
+    :app="mdAndUp"
+    height="28"
+    border="t"
+    color="header"
+    class="footer text-body-small"
+  >
     <a :href="PORTFOLIO_URL" target="_blank" rel="noopener">2026 buzz.was.here</a>
   </v-footer>
 </template>

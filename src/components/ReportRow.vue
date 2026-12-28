@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { NewsReport } from '@/api/types'
-import { originLine, PRIORITY, topicLine } from './reportText'
+import { originLine, PRIORITY } from './reportText'
+import TopicLine from './TopicLine.vue'
 
 /** A compact report for scanning. The card shows people and keywords as well. */
 defineProps<{ report: NewsReport }>()
@@ -10,7 +11,7 @@ defineProps<{ report: NewsReport }>()
   <li class="report-row">
     <div class="text">
       <h3 class="text-title-medium">{{ report.title }}</h3>
-      <p class="text-body-small">{{ topicLine(report) }} · {{ originLine(report) }}</p>
+      <p class="text-body-small"><TopicLine :report="report" /> · {{ originLine(report) }}</p>
       <p class="abstract text-body-medium">{{ report.abstract }}</p>
     </div>
     <v-chip size="small" :color="PRIORITY[report.priority].color">

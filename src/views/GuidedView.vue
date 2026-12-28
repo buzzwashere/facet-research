@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { CATEGORY_FACETS, pruneFilters, TYPE_ICONS } from '@/api/categories'
+import { CATEGORY_FACETS, pruneFilters, TYPE_ICONS, typeColor } from '@/api/categories'
+import { parseDateRange } from '@/api/dates'
 import { toQuery } from '@/api/searchParams'
 import type { FacetOption, Filters } from '@/api/types'
 import ActiveFilters from '@/components/ActiveFilters.vue'
+import CustomDates from '@/components/CustomDates.vue'
 import FilterTrayButton from '@/components/FilterTrayButton.vue'
 import ResultsPanel from '@/components/ResultsPanel.vue'
 import { useReportSearchStore } from '@/stores/reportSearch'
@@ -35,6 +37,7 @@ interface Answer {
   values: string[]
   count: number
   icon?: string
+  color?: string
 }
 interface Question {
   key: string
@@ -99,6 +102,7 @@ const answers = computed<Answer[]>(() => {
     values: [value],
     count,
     icon: key === 'type' ? TYPE_ICONS[value] : undefined,
+    color: key === 'type' ? typeColor(value) : undefined,
   }))
 })
 
@@ -120,6 +124,23 @@ const otherPlace = computed(() => {
 function isChosen(values: string[]) {
   const current = store.filters[question.value?.key ?? ''] ?? []
   return current.length === values.length && values.every((v) => current.includes(v))
+}
+
+/** The date question also takes a start and end date. */
+const asksForDates = computed(() => question.value?.key === 'published')
+const savedDates = computed(() => {
+  const value = store.filters.published?.[0]
+  return value && parseDateRange(value) ? value : ''
+})
+const choosingDates = ref(false)
+watch(question, () => {
+  choosingDates.value = false
+})
+
+/** Like the other answers, choosing the saved dates again moves on. */
+function answerWithDates() {
+  if (savedDates.value) answer([savedDates.value])
+  else choosingDates.value = true
 }
 
 /**
@@ -178,14 +199,31 @@ watch(
         :disabled="item.count === 0"
         @click="answer(item.values)"
       >
-        <v-icon v-if="item.icon" :icon="item.icon" color="secondary" />
+        <v-icon v-if="item.icon" :icon="item.icon" :color="item.color" />
         <span class="label">{{ item.label }}</span>
         <span class="count" :class="{ stale: store.loading }">{{ item.count }}</span>
+      </button>
+      <button
+        v-if="asksForDates"
+        type="button"
+        class="answer"
+        :class="{ chosen: savedDates || choosingDates }"
+        :aria-pressed="Boolean(savedDates) || choosingDates"
+        @click="answerWithDates"
+      >
+        <span class="label">Custom dates</span>
       </button>
       <button type="button" class="answer" @click="answer([])">
         <span class="label">{{ question.skip }}</span>
       </button>
     </div>
+    <CustomDates
+      v-if="asksForDates && (savedDates || choosingDates)"
+      class="dates"
+      :model-value="savedDates"
+      @save="answer([$event])"
+      @cancel="choosingDates = false"
+    />
     <v-autocomplete
       v-if="otherPlaces.length"
       class="mt-3"
@@ -261,6 +299,9 @@ h1:focus {
 .answer:disabled {
   opacity: 0.5;
   cursor: default;
+}
+.dates {
+  max-width: 300px;
 }
 .label {
   flex: 1;

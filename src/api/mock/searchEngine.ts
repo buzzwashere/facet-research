@@ -1,5 +1,6 @@
 import type { Facet, Filters, NewsReport, SearchRequest, SearchResponse, SortKey } from '../types'
 import { CATEGORY_FACETS, pruneFilters } from '../categories'
+import { isInRange, parseDateRange } from '../dates'
 import { distanceKm, parseNear, RADII_KM, type Place } from '../near'
 import { normalizeWords } from './text'
 
@@ -90,7 +91,7 @@ export const FACETS: FacetDef[] = [
   },
   {
     key: 'published',
-    label: 'Published',
+    label: 'Published Date',
     noun: 'published',
     type: 'single',
     match: 'any',
@@ -99,7 +100,11 @@ export const FACETS: FacetDef[] = [
       { value: '7', label: 'Last 7 days' },
       { value: '30', label: 'Last 30 days' },
     ],
-    has: (i, value, now) => now - Date.parse(i.publishedAt) <= Number(value) * DAY_MS,
+    has: (i, value, now) => {
+      const range = parseDateRange(value)
+      if (range) return isInRange(i.publishedAt.slice(0, 10), range)
+      return now - Date.parse(i.publishedAt) <= Number(value) * DAY_MS
+    },
   },
   // A report has many people and keywords, so picking two means "has both".
   {
@@ -209,7 +214,9 @@ function buildFacet(
     ...option,
     count: base.filter((item) => def.has(item, option.value, now)).length,
   }))
-  return type === 'single' ? { type, key, label, options } : { type, key, label, match, options }
+  return type === 'single'
+    ? { type, key, label, options, customDates: key === 'published' }
+    : { type, key, label, match, options }
 }
 
 const PRIORITY_RANK = { high: 0, medium: 1, low: 2 }
@@ -233,6 +240,12 @@ export function paginate(matches: NewsReport[], sort: SortKey, page: number, pag
   }
 }
 
+/** The filter sections as the layouts show them: the date first, then the order of FACETS. */
+const SECTIONS = [
+  ...FACETS.filter((def) => def.key === 'published'),
+  ...FACETS.filter((def) => def.key !== 'published'),
+]
+
 export function runSearch(
   table: NewsReport[],
   request: SearchRequest,
@@ -242,7 +255,7 @@ export function runSearch(
   const textMatches = matchText(table, request.q)
   const matches = applyFilters(textMatches, request.filters, now)
   const { type: types = [] } = request.filters
-  const applicable = FACETS.filter(
+  const applicable = SECTIONS.filter(
     ({ onlyForType }) => !onlyForType || (types.length === 1 && types[0] === onlyForType),
   )
 

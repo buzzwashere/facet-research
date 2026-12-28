@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import json from '../public/data/reports.json'
+import { describeDateRange, parseDateRange } from '../src/api/dates'
 import { distanceKm, parseCoordinates, parseNear } from '../src/api/near'
 import { runSearch } from '../src/api/mock/searchEngine'
 import { fromQuery, toQuery } from '../src/api/searchParams'
@@ -57,6 +58,16 @@ describe('runSearch', () => {
     expectReports({ published: ['7'] }, (d) => newest - Date.parse(d.publishedAt) <= 7 * 864e5)
   })
 
+  it('filters by custom dates, including both days', () => {
+    const day = (d: NewsReport) => d.publishedAt.slice(0, 10)
+    const inside = (d: NewsReport) => day(d) >= '2026-12-01' && day(d) <= '2026-12-15'
+    expectReports({ published: ['2026-12-01..2026-12-15'] }, inside)
+    expectReports({ published: ['2026-12-01..'] }, (d) => day(d) >= '2026-12-01')
+    expectReports({ published: ['..2026-12-15'] }, (d) => day(d) <= '2026-12-15')
+    const oneDay = day(data[0]!)
+    expectReports({ published: [`${oneDay}..${oneDay}`] }, (d) => day(d) === oneDay)
+  })
+
   it('matches the start of words, not the middle', () => {
     expect(search({}, { q: 'elect' }).total).toBeGreaterThan(0)
     expect(search({}, { q: 'lection' }).total).toBe(0)
@@ -88,6 +99,20 @@ describe('runSearch', () => {
     const result = search({}, { page: 999 }, 12)
     expect(result.page).toBe(Math.ceil(data.length / 12))
     expect(result.items.length).toBeGreaterThan(0)
+  })
+})
+
+describe('custom dates', () => {
+  it.each(['7', '', '..', '2026-12-15..2026-12-01', '2026-02-30..', '2026-12-01..x', 'a..b..c'])(
+    'rejects "%s"',
+    (value) => expect(parseDateRange(value)).toBeNull(),
+  )
+
+  it('reads them out in words', () => {
+    const read = (value: string) => describeDateRange(parseDateRange(value)!)
+    expect(read('2026-12-01..2026-12-15')).toMatch(/^Dec 1\D+15, 2026$/)
+    expect(read('2026-12-01..')).toBe('From Dec 1, 2026')
+    expect(read('..2026-12-15')).toBe('Until Dec 15, 2026')
   })
 })
 

@@ -1,6 +1,7 @@
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { pruneFilters } from '@/api/categories'
+import { describeDateRange, parseDateRange } from '@/api/dates'
 import { describeNear } from '@/api/near'
 import { searchReports, suggestFilters } from '@/api/reports'
 import { DEFAULT_SORT, fromQuery, queryKey, toQuery } from '@/api/searchParams'
@@ -22,6 +23,8 @@ export interface ActiveFilter {
 function describe(facet: Facet | undefined, value: string): string {
   if (!facet) return value
   if (facet.type === 'near') return describeNear(value, facet.places)
+  const range = facet.type === 'single' ? parseDateRange(value) : null
+  if (range) return describeDateRange(range)
   const label = facet.options.find((o) => o.value === value)?.label ?? value
   // "High" says little on its own in a row of chips.
   return facet.key === 'priority' ? `${label} priority` : label
@@ -34,6 +37,13 @@ export const useReportSearchStore = defineStore('reportSearch', () => {
   const filters = ref<Filters>({})
   const sort = ref<SortKey>(DEFAULT_SORT)
   const page = ref(1)
+
+  /** The last custom dates used, to start from when Custom is picked again. */
+  const lastDates = ref('')
+  function rememberDates(value: string | undefined) {
+    if (value && parseDateRange(value)) lastDates.value = value
+  }
+  watch(() => filters.value.published?.[0], rememberDates)
 
   const request = computed<SearchRequest>(() => ({
     q: q.value,
@@ -137,6 +147,8 @@ export const useReportSearchStore = defineStore('reportSearch', () => {
     query,
     key,
     activeFilters,
+    lastDates,
+    rememberDates,
     preview,
     suggest,
     setFilters,

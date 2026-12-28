@@ -1,3 +1,4 @@
+import { nextDay, parseDateRange } from './dates'
 import { describeNear, parseNear, type Place } from './near'
 import type { Filters } from './types'
 
@@ -181,6 +182,18 @@ export function rulesFromFilters(filters: Filters, fields: FieldInfo[]): RuleGro
     Object.entries(filters).flatMap(([key, values]) => {
       const field = fields.find((f) => f.key === key)
       if (!field || !values.length) return []
+      const range = field.kind === 'date' ? parseDateRange(values[0]) : null
+      if (range) {
+        const dates: Condition[] = []
+        if (range.start) {
+          dates.push({ ...newCondition(field), operator: 'onOrAfter', values: [range.start] })
+        }
+        // The range includes its last day, and "before" does not.
+        if (range.end) {
+          dates.push({ ...newCondition(field), operator: 'before', values: [nextDay(range.end)] })
+        }
+        return dates
+      }
       return [{ ...newCondition(field), operator: operatorFor(key, field.kind), values: [...values] }]
     }),
   )

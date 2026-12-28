@@ -21,7 +21,8 @@ export function listFields(table: NewsReport[]): FieldInfo[] {
     if (def.key === 'near') {
       return { ...base, kind: 'near', places: listPlaces(table), radiiKm: RADII_KM }
     }
-    if (def.key === 'published') return { ...base, kind: 'date' }
+    // Reads as a sentence here: "Published in the last 30 days".
+    if (def.key === 'published') return { ...base, label: 'Published', kind: 'date' }
     const options = def.options(table)
     return {
       ...base,

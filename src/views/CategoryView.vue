@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useDisplay } from 'vuetify'
-import { CATEGORY_FACETS, TYPE_ICONS } from '@/api/categories'
+import { CATEGORY_FACETS, TYPE_ICONS, typeColor } from '@/api/categories'
 import FacetPanels from '@/components/FacetPanels.vue'
 import FilterTrayButton from '@/components/FilterTrayButton.vue'
 import ResultsPanel from '@/components/ResultsPanel.vue'
@@ -58,11 +58,13 @@ function open(type: string) {
           border
           flat
           :disabled="option.count === 0"
-          :prepend-icon="TYPE_ICONS[option.value]"
           :title="option.label"
           :subtitle="`${option.count} ${option.count === 1 ? 'report' : 'reports'}`"
           @click="open(option.value)"
         >
+          <template #prepend>
+            <v-icon :icon="TYPE_ICONS[option.value]" :color="typeColor(option.value)" />
+          </template>
           <v-card-text>Filter by {{ detailsFor(option.value).join(' and ').toLowerCase() }}</v-card-text>
         </v-card>
       </div>
@@ -87,6 +89,7 @@ function open(type: string) {
       >
         All categories
       </v-btn>
+      <v-icon :icon="TYPE_ICONS[category]" :color="typeColor(category)" />
       <h1 class="text-headline-small">{{ category }}</h1>
     </div>
     <div class="split">
@@ -96,7 +99,7 @@ function open(type: string) {
           :key="category"
           :facets="facets"
           :filters="store.filters"
-          :initially-open="3"
+          :initially-open="4"
           @change="store.setFilter"
         />
         <v-skeleton-loader v-else type="article, article, article" />

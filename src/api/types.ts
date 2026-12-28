@@ -42,6 +42,8 @@ export interface TermsFacet extends FacetBase {
 export interface SingleFacet extends FacetBase {
   type: 'single'
   options: FacetOption[]
+  /** Also takes a start and end date. See dates.ts for the value format. */
+  customDates: boolean
 }
 
 /** Distance from a point. See near.ts for the value format. */
