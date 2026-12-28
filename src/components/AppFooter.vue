@@ -16,7 +16,7 @@ const { mdAndUp } = useDisplay()
     color="header"
     class="footer text-body-small"
   >
-    <a :href="PORTFOLIO_URL" target="_blank" rel="noopener">2026 buzz.was.here</a>
+    <a :href="PORTFOLIO_URL" target="_blank" rel="noopener">2026 buzz.was.here<span class="d-sr-only"> (opens in a new tab)</span></a>
   </v-footer>
 </template>
 

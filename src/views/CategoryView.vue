@@ -1,10 +1,13 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, useTemplateRef, watch } from 'vue'
 import { useDisplay } from 'vuetify'
 import { CATEGORY_FACETS, TYPE_ICONS, typeColor } from '@/api/categories'
+import { toQuery } from '@/api/searchParams'
 import FacetPanels from '@/components/FacetPanels.vue'
 import FilterTrayButton from '@/components/FilterTrayButton.vue'
 import ResultsPanel from '@/components/ResultsPanel.vue'
+import SkipLink from '@/components/SkipLink.vue'
+import { focusIfLost } from '@/composables/focus'
 import { useReportSearchStore } from '@/stores/reportSearch'
 
 /** Pick a report type first, then see the filters that only make sense for it. */
@@ -32,15 +35,23 @@ const facetsReady = computed(() =>
   ),
 )
 
-function open(type: string) {
-  store.setFilter('type', [type])
+/** A real link, so it works from the keyboard and in a new tab. The store follows the address. */
+const linkTo = (type: string) => ({
+  name: 'category',
+  query: toQuery({ q: store.q, filters: { ...store.filters, type: [type] }, sort: store.sort, page: 1 }),
+})
+
+// The link or button that was used is gone, so start at the new heading.
+const heading = useTemplateRef('heading')
+watch(category, () => {
   window.scrollTo({ top: 0 })
-}
+  void focusIfLost(() => heading.value)
+})
 </script>
 
 <template>
   <div v-if="!category" class="fit-scroll">
-    <h1 class="text-headline-small mb-1">What kind of news?</h1>
+    <h1 ref="heading" class="text-headline-small mb-1" tabindex="-1">What kind of news?</h1>
     <p class="text-body-medium mb-4">Each category has its own filters.</p>
 
     <v-alert v-if="store.error" type="error" variant="tonal" :text="store.error">
@@ -60,7 +71,7 @@ function open(type: string) {
           :disabled="option.count === 0"
           :title="option.label"
           :subtitle="`${option.count} ${option.count === 1 ? 'report' : 'reports'}`"
-          @click="open(option.value)"
+          :to="linkTo(option.value)"
         >
           <template #prepend>
             <v-icon :icon="TYPE_ICONS[option.value]" :color="typeColor(option.value)" />
@@ -90,10 +101,11 @@ function open(type: string) {
         All categories
       </v-btn>
       <v-icon :icon="TYPE_ICONS[category]" :color="typeColor(category)" />
-      <h1 class="text-headline-small">{{ category }}</h1>
+      <h1 ref="heading" class="text-headline-small" tabindex="-1">{{ category }}</h1>
     </div>
     <div class="split">
       <aside v-if="mdAndUp" class="split-side" aria-label="Filters">
+        <SkipLink target="results">Skip filters</SkipLink>
         <FacetPanels
           v-if="facetsReady"
           :key="category"

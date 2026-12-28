@@ -9,6 +9,7 @@ defineProps<{ report: NewsReport }>()
 
 <template>
   <v-card
+    tag="li"
     class="report-card h-100 d-flex flex-column pa-4"
     border
     flat
@@ -18,6 +19,7 @@ defineProps<{ report: NewsReport }>()
       <TopicLine class="text-label-large" :report="report" />
       <v-chip size="small" :color="PRIORITY[report.priority].color">
         {{ PRIORITY[report.priority].label }}
+        <span v-if="report.priority !== 'high'" class="d-sr-only">&nbsp;priority</span>
       </v-chip>
     </div>
     <h3 class="text-title-medium">{{ report.title }}</h3>

@@ -104,7 +104,7 @@ const setValue = (value: string | null) => setValues(value ? [value] : [])
       icon="mdi-close"
       variant="text"
       size="small"
-      aria-label="Remove condition"
+      :aria-label="`Remove condition on ${field?.label ?? 'a field'}`"
       @click="emit('remove')"
     />
   </div>

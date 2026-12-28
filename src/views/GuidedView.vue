@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue'
+import { computed, nextTick, ref, useTemplateRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { CATEGORY_FACETS, pruneFilters, TYPE_ICONS, typeColor } from '@/api/categories'
 import { parseDateRange } from '@/api/dates'
@@ -9,6 +9,7 @@ import ActiveFilters from '@/components/ActiveFilters.vue'
 import CustomDates from '@/components/CustomDates.vue'
 import FilterTrayButton from '@/components/FilterTrayButton.vue'
 import ResultsPanel from '@/components/ResultsPanel.vue'
+import { focusIfLost } from '@/composables/focus'
 import { useReportSearchStore } from '@/stores/reportSearch'
 
 /**
@@ -142,6 +143,11 @@ function answerWithDates() {
   if (savedDates.value) answer([savedDates.value])
   else choosingDates.value = true
 }
+const datesButton = useTemplateRef('datesButton')
+function cancelDates() {
+  choosingDates.value = false
+  void focusIfLost(() => datesButton.value)
+}
 
 /**
  * Changes the page address, and the store follows it. The question and its
@@ -201,10 +207,12 @@ watch(
       >
         <v-icon v-if="item.icon" :icon="item.icon" :color="item.color" />
         <span class="label">{{ item.label }}</span>
-        <span class="count" :class="{ stale: store.loading }">{{ item.count }}</span>
+        <span class="count"><span class="d-sr-only">, </span>{{ item.count }}<span class="d-sr-only">{{ item.count === 1 ? ' report' : ' reports' }}</span></span>
+        <v-icon v-if="isChosen(item.values)" icon="mdi-check" color="primary" />
       </button>
       <button
         v-if="asksForDates"
+        ref="datesButton"
         type="button"
         class="answer"
         :class="{ chosen: savedDates || choosingDates }"
@@ -212,6 +220,7 @@ watch(
         @click="answerWithDates"
       >
         <span class="label">Custom dates</span>
+        <v-icon v-if="savedDates || choosingDates" icon="mdi-check" color="primary" />
       </button>
       <button type="button" class="answer" @click="answer([])">
         <span class="label">{{ question.skip }}</span>
@@ -222,7 +231,7 @@ watch(
       class="dates"
       :model-value="savedDates"
       @save="answer([$event])"
-      @cancel="choosingDates = false"
+      @cancel="cancelDates"
     />
     <v-autocomplete
       v-if="otherPlaces.length"
@@ -277,7 +286,7 @@ h1:focus {
   gap: 12px;
   min-height: 52px;
   padding: 8px 16px;
-  border: 1px solid rgba(var(--v-theme-on-surface), 0.2);
+  border: 1px solid rgba(var(--v-theme-on-surface), 0.5);
   border-radius: 6px;
   background: rgb(var(--v-theme-surface));
   color: inherit;
@@ -309,8 +318,5 @@ h1:focus {
 .count {
   color: rgba(var(--v-theme-on-surface), 0.7);
   font-variant-numeric: tabular-nums;
-}
-.stale {
-  opacity: 0.4;
 }
 </style>

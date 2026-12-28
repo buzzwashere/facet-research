@@ -25,6 +25,8 @@ export default createVuetify({
           'type-health': '#B8205A',
           'type-weather': '#0A6AA8',
         },
+        // Vuetify's 0.6 is too faint for small text on a tint.
+        variables: { 'medium-emphasis-opacity': 0.7 },
       },
       dark: {
         colors: {

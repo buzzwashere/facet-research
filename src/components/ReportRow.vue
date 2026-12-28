@@ -16,6 +16,7 @@ defineProps<{ report: NewsReport }>()
     </div>
     <v-chip size="small" :color="PRIORITY[report.priority].color">
       {{ PRIORITY[report.priority].label }}
+      <span v-if="report.priority !== 'high'" class="d-sr-only">&nbsp;priority</span>
     </v-chip>
   </li>
 </template>

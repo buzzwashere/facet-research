@@ -3,6 +3,7 @@ import { useDisplay } from 'vuetify'
 import FacetPanels from '@/components/FacetPanels.vue'
 import FilterTrayButton from '@/components/FilterTrayButton.vue'
 import ResultsPanel from '@/components/ResultsPanel.vue'
+import SkipLink from '@/components/SkipLink.vue'
 import { useReportSearchStore } from '@/stores/reportSearch'
 
 /** Facets stay visible on the left and apply immediately. Small screens get the tray. */
@@ -13,6 +14,7 @@ const { mdAndUp } = useDisplay()
 <template>
   <div class="split">
     <aside v-if="mdAndUp" class="split-side" aria-label="Filters">
+      <SkipLink target="results">Skip filters</SkipLink>
       <FacetPanels
         v-if="store.facets.length"
         :facets="store.facets"

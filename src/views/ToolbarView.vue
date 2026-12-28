@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { CATEGORY_FACETS } from '@/api/categories'
 import FacetControl from '@/components/FacetControl.vue'
 import ResultsPanel from '@/components/ResultsPanel.vue'
+import { focusInside } from '@/composables/focus'
 import { useReportSearchStore } from '@/stores/reportSearch'
 
 /** Facets sit in dropdowns above full-width results and apply immediately. */
@@ -30,10 +31,12 @@ const selectedCount = (key: string) => store.filters[key]?.length ?? 0
         :key="facet.key"
         :close-on-content-click="false"
         location="bottom start"
+        @update:model-value="$event && focusInside(`filter-${facet.key}`)"
       >
         <template #activator="{ props: activator }">
           <v-btn
             v-bind="activator"
+            aria-haspopup="dialog"
             append-icon="mdi-menu-down"
             :color="selectedCount(facet.key) ? 'primary' : undefined"
             :variant="selectedCount(facet.key) ? 'tonal' : 'outlined'"
@@ -41,7 +44,13 @@ const selectedCount = (key: string) => store.filters[key]?.length ?? 0
             {{ facet.label }}{{ selectedCount(facet.key) ? ` (${selectedCount(facet.key)})` : '' }}
           </v-btn>
         </template>
-        <v-card width="300" class="pa-3">
+        <v-card
+          :id="`filter-${facet.key}`"
+          width="300"
+          class="pa-3"
+          role="dialog"
+          :aria-label="`${facet.label} filter`"
+        >
           <FacetControl
             :facet="facet"
             :model-value="store.filters[facet.key] ?? []"

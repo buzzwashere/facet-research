@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, ref, useTemplateRef, watch } from 'vue'
 import { parseDateRange } from '@/api/dates'
 import type { Facet, FacetOption } from '@/api/types'
+import { focusIfLost } from '@/composables/focus'
 import CustomDates from './CustomDates.vue'
 import NearControl from './NearControl.vue'
 
@@ -52,6 +53,20 @@ function pick(value: unknown) {
   choosingDates.value = value === CUSTOM && !savedRange.value
   if (value !== CUSTOM) emit('update:modelValue', value ? [String(value)] : [])
 }
+
+// Save and Cancel disappear once used, so focus goes back to the chosen option.
+const single = useTemplateRef('single')
+const focusPicked = () =>
+  focusIfLost(() => single.value?.querySelector<HTMLElement>('input[type=radio]:checked'))
+
+function saveDates(range: string) {
+  emit('update:modelValue', [range])
+  void focusPicked()
+}
+function cancelDates() {
+  choosingDates.value = false
+  void focusPicked()
+}
 </script>
 
 <template>
@@ -62,7 +77,7 @@ function pick(value: unknown) {
     @update:model-value="emit('update:modelValue', $event)"
   />
 
-  <div v-else-if="facet.type === 'single'">
+  <div v-else-if="facet.type === 'single'" ref="single">
     <v-radio-group :model-value="picked" :aria-label="facet.label" @update:model-value="pick">
       <v-radio value="" label="Any time" />
       <v-radio
@@ -73,7 +88,7 @@ function pick(value: unknown) {
       >
         <template #label>
           <span class="option-label">{{ option.label }}</span>
-          <span class="option-count">{{ option.count }}</span>
+          <span class="option-count"><span class="d-sr-only">, </span>{{ option.count }}<span class="d-sr-only">{{ option.count === 1 ? ' report' : ' reports' }}</span></span>
         </template>
       </v-radio>
       <v-radio v-if="facet.customDates" :value="CUSTOM" label="Custom" />
@@ -81,8 +96,8 @@ function pick(value: unknown) {
     <CustomDates
       v-if="picked === CUSTOM"
       :model-value="savedRange"
-      @save="emit('update:modelValue', [$event])"
-      @cancel="choosingDates = false"
+      @save="saveDates"
+      @cancel="cancelDates"
     />
   </div>
 
@@ -103,10 +118,10 @@ function pick(value: unknown) {
     >
       <template #label>
         <span class="option-label">{{ option.label }}</span>
-        <span class="option-count">{{ option.count }}</span>
+        <span class="option-count"><span class="d-sr-only">, </span>{{ option.count }}<span class="d-sr-only">{{ option.count === 1 ? ' report' : ' reports' }}</span></span>
       </template>
     </v-checkbox>
-    <p v-if="!visibleOptions.length" class="text-body-small py-2">Nothing matches.</p>
+    <p v-if="!visibleOptions.length" class="text-body-small py-2" role="status">Nothing matches.</p>
     <v-btn
       v-if="options.length > COLLAPSED_COUNT && !find"
       :aria-expanded="expanded"
@@ -117,6 +132,7 @@ function pick(value: unknown) {
       @click="expanded = !expanded"
     >
       {{ expanded ? 'Show fewer' : `Show all ${options.length}` }}
+      <span class="d-sr-only">&nbsp;options for {{ facet.label }}</span>
     </v-btn>
   </div>
 </template>

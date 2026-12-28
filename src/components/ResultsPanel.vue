@@ -43,7 +43,8 @@ watch(
 </script>
 
 <template>
-  <section class="fit" aria-label="Results">
+  <section id="results" class="fit" aria-labelledby="results-heading" tabindex="-1">
+    <h2 id="results-heading" class="d-sr-only">Results</h2>
     <div class="d-flex flex-wrap align-center ga-3 mb-3">
       <slot name="actions" />
       <p class="text-title-medium" role="status">{{ summary }}</p>
@@ -58,6 +59,7 @@ watch(
       />
       <v-btn-toggle
         v-model="preferences.resultsView"
+        role="group"
         aria-label="Results view"
         mandatory
         density="compact"
@@ -65,8 +67,8 @@ watch(
         color="primary"
         divided
       >
-        <v-btn value="cards" width="44" icon="mdi-view-grid-outline" aria-label="Card view" title="Card view" />
-        <v-btn value="list" width="44" icon="mdi-view-list-outline" aria-label="List view" title="List view" />
+        <v-btn value="cards" width="44" icon="mdi-view-grid-outline" aria-label="Card view" title="Card view" :aria-pressed="preferences.resultsView === 'cards'" />
+        <v-btn value="list" width="44" icon="mdi-view-list-outline" aria-label="List view" title="List view" :aria-pressed="preferences.resultsView === 'list'" />
       </v-btn-toggle>
     </div>
 
@@ -76,7 +78,7 @@ watch(
       <v-progress-linear v-if="store.loading" indeterminate color="primary" height="3" />
     </div>
 
-    <div ref="scroller" class="fit-scroll" tabindex="0">
+    <div ref="scroller" class="fit-scroll" role="group" aria-label="Report list" :aria-busy="store.loading" tabindex="0">
       <v-alert v-if="store.error" type="error" variant="tonal" :text="store.error">
         <template #append>
           <v-btn variant="text" @click="store.search()">Try again</v-btn>
@@ -103,14 +105,14 @@ watch(
       </v-empty-state>
 
       <template v-else>
-        <v-card v-if="preferences.resultsView === 'list'" border flat :class="{ stale: store.loading }">
-          <ul class="list">
+        <v-card v-if="preferences.resultsView === 'list'" border flat>
+          <ul class="list" role="list">
             <ReportRow v-for="report in store.items" :key="report.id" :report="report" />
           </ul>
         </v-card>
-        <div v-else class="card-grid" :class="{ stale: store.loading }">
+        <ul v-else class="card-grid list" role="list">
           <ReportCard v-for="report in store.items" :key="report.id" :report="report" />
-        </div>
+        </ul>
       </template>
     </div>
 
@@ -131,8 +133,5 @@ watch(
   margin: 0;
   padding: 0;
   list-style: none;
-}
-.stale {
-  opacity: 0.55;
 }
 </style>

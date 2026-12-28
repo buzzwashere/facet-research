@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, ref, shallowRef, useId, watch } from 'vue'
 import type { Suggestion, SuggestResponse } from '@/api/types'
-import { useReportSearchStore } from '@/stores/reportSearch'
+import { useReportSearchStore, type ActiveFilter } from '@/stores/reportSearch'
 
 /**
  * A search box that offers filters for the words being typed. Chosen filters
@@ -121,6 +121,11 @@ function chooseFilters(suggestion: Suggestion) {
   input.value?.focus()
 }
 
+function removeFilter(filter: ActiveFilter) {
+  store.removeFilter(filter)
+  input.value?.focus()
+}
+
 function searchText() {
   store.setText(text.value)
   close()
@@ -191,7 +196,7 @@ onBeforeUnmount(() => clearTimeout(timer))
         closable
         size="small"
         color="primary"
-        @click:close="store.removeFilter(filter)"
+        @click:close="removeFilter(filter)"
       >
         {{ filter.label }}
       </v-chip>
@@ -237,8 +242,8 @@ onBeforeUnmount(() => clearTimeout(timer))
         >
           <v-icon :icon="row.icon" size="20" color="secondary" />
           <span class="label">{{ row.label }}</span>
-          <span class="detail">{{ row.detail }}</span>
-          <span class="count">{{ row.count }}</span>
+          <span class="detail"><span class="d-sr-only">, </span>{{ row.detail }}</span>
+          <span class="count"><span class="d-sr-only">, </span>{{ row.count }}<span class="d-sr-only">{{ row.count === 1 ? ' report' : ' reports' }}</span></span>
         </li>
       </ul>
     </v-card>
@@ -259,7 +264,7 @@ onBeforeUnmount(() => clearTimeout(timer))
   gap: 6px;
   min-height: 52px;
   padding: 8px 12px;
-  border: 1px solid rgba(var(--v-theme-on-surface), 0.4);
+  border: 1px solid rgba(var(--v-theme-on-surface), 0.55);
   border-radius: 6px;
   background: rgb(var(--v-theme-surface));
   cursor: text;
@@ -278,6 +283,10 @@ input {
   color: inherit;
   font: inherit;
   font-size: 1rem;
+}
+input::placeholder {
+  color: rgba(var(--v-theme-on-surface), 0.7);
+  opacity: 1;
 }
 .popup {
   position: absolute;
@@ -305,6 +314,8 @@ li:hover {
 }
 li.active {
   background: rgba(var(--v-theme-primary), 0.14);
+  outline: 2px solid rgb(var(--v-theme-primary));
+  outline-offset: -2px;
 }
 .label {
   flex: 1;

@@ -1,5 +1,7 @@
 <script setup lang="ts">
+import { nextTick, useTemplateRef } from 'vue'
 import { newCondition, newGroup, type FieldInfo, type Rule, type RuleGroup } from '@/api/rules'
+import { focusIfLost } from '@/composables/focus'
 import ConditionRow from './ConditionRow.vue'
 
 /**
@@ -13,15 +15,28 @@ const setRules = (rules: Rule[]) => emit('change', { ...props.group, rules })
 const replaceRule = (rule: Rule) =>
   setRules(props.group.rules.map((r) => (r.id === rule.id ? rule : r)))
 
+const editor = useTemplateRef('editor')
+
+/** The new condition is where the user carries on. */
+async function focusLastRule() {
+  await nextTick()
+  const rules = [...(editor.value?.children ?? [])].filter((el) => el.matches('.row, .inner'))
+  rules.at(-1)?.querySelector<HTMLElement>('input:not([type=hidden])')?.focus()
+}
+
 function removeRule(rule: Rule) {
   const rules = props.group.rules.filter((r) => r.id !== rule.id)
   if (props.inner && !rules.length) emit('remove')
-  else setRules(rules)
+  else {
+    setRules(rules)
+    void focusIfLost(() => editor.value?.querySelector<HTMLElement>(':scope > .actions button'))
+  }
 }
 
 function addCondition() {
   const [field] = props.fields
   if (field) setRules([...props.group.rules, newCondition(field)])
+  void focusLastRule()
 }
 
 function addGroup() {
@@ -29,14 +44,17 @@ function addGroup() {
   // An inner group is only useful if it joins its conditions the other way.
   const match = props.group.match === 'all' ? 'any' : 'all'
   if (field) setRules([...props.group.rules, newGroup(match, [newCondition(field)])])
+  void focusLastRule()
 }
 </script>
 
 <template>
-  <div :class="{ inner }" role="group" :aria-label="inner ? 'Condition group' : 'Query'">
+  <div ref="editor" :class="{ inner }" role="group" :aria-label="inner ? 'Condition group' : 'Query'">
     <div class="d-flex flex-wrap align-center ga-2 mb-3">
       <span>Match</span>
       <v-btn-toggle
+        role="group"
+        aria-label="Match all or any"
         :model-value="group.match"
         mandatory
         density="compact"
@@ -45,8 +63,8 @@ function addGroup() {
         divided
         @update:model-value="emit('change', { ...group, match: $event })"
       >
-        <v-btn value="all">All</v-btn>
-        <v-btn value="any">Any</v-btn>
+        <v-btn value="all" :aria-pressed="group.match === 'all'">All</v-btn>
+        <v-btn value="any" :aria-pressed="group.match === 'any'">Any</v-btn>
       </v-btn-toggle>
       <span>of these conditions</span>
       <v-spacer />
@@ -77,7 +95,7 @@ function addGroup() {
       No conditions yet, so every report matches.
     </p>
 
-    <div class="d-flex flex-wrap ga-2 mt-3">
+    <div class="actions d-flex flex-wrap ga-2 mt-3">
       <v-btn variant="tonal" color="primary" prepend-icon="mdi-plus" @click="addCondition">
         Add condition
       </v-btn>

@@ -27,6 +27,16 @@ Results show as cards or as a compact list, and the header has a light and dark
 theme switch. These choices and the items per page (20 at first) are remembered in the browser, in
 `src/stores/preferences.ts`. The theme starts out matching the system setting.
 
+## Accessibility
+
+The target is WCAG 2.1 AA, which covers the Section 508 rules for web pages.
+
+- **Color:** text has a contrast of at least 4.5 to 1, and icons and control borders at least
+  3 to 1. The colors are in `src/plugins/vuetify.ts`, so check both themes after changing one.
+- **Focus:** the outline is set once, in `src/App.vue`. When a control disappears after it is
+  used, call `focusIfLost` from `src/composables/focus.ts`, so keyboard users keep their place.
+- **Announcements:** result counts, new pages, and errors are read out by screen readers.
+
 ## Things to type in the search box
 
 | Text | What it offers |

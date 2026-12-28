@@ -8,6 +8,8 @@ declare module 'vue-router' {
     search?: boolean
     /** Set on pages that show the plain search field at the top. */
     searchField?: boolean
+    /** Set on pages without a visible title, so screen readers still get a heading. */
+    hiddenTitle?: boolean
   }
 }
 
@@ -19,25 +21,25 @@ const router = createRouter({
       path: '/sidebar',
       name: 'sidebar',
       component: () => import('@/views/SidebarView.vue'),
-      meta: { title: 'Sidebar', search: true, searchField: true },
+      meta: { title: 'Sidebar', search: true, searchField: true, hiddenTitle: true },
     },
     {
       path: '/toolbar',
       name: 'toolbar',
       component: () => import('@/views/ToolbarView.vue'),
-      meta: { title: 'Toolbar', search: true, searchField: true },
+      meta: { title: 'Toolbar', search: true, searchField: true, hiddenTitle: true },
     },
     {
       path: '/tray',
       name: 'tray',
       component: () => import('@/views/TrayView.vue'),
-      meta: { title: 'Filter tray', search: true, searchField: true },
+      meta: { title: 'Filter tray', search: true, searchField: true, hiddenTitle: true },
     },
     {
       path: '/search-box',
       name: 'search-box',
       component: () => import('@/views/SearchBoxView.vue'),
-      meta: { title: 'Search box', search: true },
+      meta: { title: 'Search box', search: true, hiddenTitle: true },
     },
     {
       path: '/category',

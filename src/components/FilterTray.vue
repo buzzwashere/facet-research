@@ -75,9 +75,9 @@ onBeforeUnmount(() => clearTimeout(timer))
 </script>
 
 <template>
-  <v-dialog v-model="open" class="tray" transition="slide-x-reverse-transition" scrollable>
-    <v-card rounded="0" aria-label="Filters">
-      <v-toolbar color="header" density="comfortable" title="Filters">
+  <v-dialog v-model="open" class="tray" aria-label="Filters" transition="slide-x-reverse-transition" scrollable>
+    <v-card rounded="0">
+      <v-toolbar tag="div" color="header" density="comfortable" title="Filters">
         <v-btn icon="mdi-close" aria-label="Close without applying" @click="open = false" />
       </v-toolbar>
       <v-divider />
@@ -91,6 +91,7 @@ onBeforeUnmount(() => clearTimeout(timer))
         />
       </v-card-text>
       <v-divider />
+      <p class="d-sr-only" role="status">{{ hasDraft && !counting ? applyLabel : '' }}</p>
       <v-card-actions class="pa-4">
         <v-btn :disabled="!hasDraft" @click="updateDraft({})">Reset</v-btn>
         <v-spacer />

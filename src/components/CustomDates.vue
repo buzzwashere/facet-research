@@ -58,8 +58,10 @@ function cancel() {
       label="End date"
       :min="start || undefined"
       :error-messages="endError"
+      :aria-invalid="Boolean(endError)"
       hide-details="auto"
     />
+    <p class="d-sr-only" role="alert">{{ endError }}</p>
     <div v-if="isUnsaved" class="d-flex justify-end ga-2">
       <v-btn size="small" variant="text" @click="cancel">Cancel</v-btn>
       <v-btn size="small" variant="flat" color="primary" type="submit" :disabled="!isValid">Save</v-btn>

@@ -53,6 +53,7 @@ li {
 }
 li.current {
   border-color: rgb(var(--v-theme-primary));
+  border-left-width: 5px;
 }
 button[type='button']:first-child {
   display: flex;
