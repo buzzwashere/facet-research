@@ -117,6 +117,15 @@ html {
   outline: 2px solid rgb(var(--v-theme-primary));
   outline-offset: 2px;
 }
+/*
+ * Report titles are tab stops, so keyboard users can go from result to result.
+ * Each kind of result sets a scroll margin that brings the rest of it into view.
+ */
+.report-title {
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 2px;
+}
 /* These sit in boxes that would cut off an outline around them. */
 .v-tab:focus-visible,
 .v-expansion-panel-title:focus-visible,

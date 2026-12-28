@@ -10,7 +10,7 @@ defineProps<{ report: NewsReport }>()
 <template>
   <li class="report-row">
     <div class="text">
-      <h3 class="text-title-medium">{{ report.title }}</h3>
+      <h3 class="report-title text-title-medium" tabindex="0">{{ report.title }}</h3>
       <p class="text-body-small"><TopicLine :report="report" /> · {{ originLine(report) }}</p>
       <p class="abstract text-body-medium">{{ report.abstract }}</p>
     </div>
@@ -22,6 +22,9 @@ defineProps<{ report: NewsReport }>()
 </template>
 
 <style scoped>
+.report-title {
+  scroll-margin-block: 14px 64px;
+}
 .report-row {
   display: flex;
   align-items: flex-start;

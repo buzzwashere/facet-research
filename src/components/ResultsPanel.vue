@@ -78,7 +78,7 @@ watch(
       <v-progress-linear v-if="store.loading" indeterminate color="primary" height="3" />
     </div>
 
-    <div ref="scroller" class="fit-scroll" role="group" aria-label="Report list" :aria-busy="store.loading" tabindex="0">
+    <div ref="scroller" class="fit-scroll" role="group" aria-label="Report list" :aria-busy="store.loading">
       <v-alert v-if="store.error" type="error" variant="tonal" :text="store.error">
         <template #append>
           <v-btn variant="text" @click="store.search()">Try again</v-btn>

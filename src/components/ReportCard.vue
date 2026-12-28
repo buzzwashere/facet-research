@@ -22,7 +22,7 @@ defineProps<{ report: NewsReport }>()
         <span v-if="report.priority !== 'high'" class="d-sr-only">&nbsp;priority</span>
       </v-chip>
     </div>
-    <h3 class="text-title-medium">{{ report.title }}</h3>
+    <h3 class="report-title text-title-medium" tabindex="0">{{ report.title }}</h3>
     <p class="text-body-small mt-1">{{ originLine(report) }}</p>
     <p class="text-body-medium my-3">{{ report.abstract }}</p>
     <div class="mt-auto text-body-small">
@@ -33,6 +33,9 @@ defineProps<{ report: NewsReport }>()
 </template>
 
 <style scoped>
+.report-title {
+  scroll-margin-block: 56px 190px;
+}
 .report-card {
   border-top: 3px solid rgba(var(--accent), 0.7);
 }
